@@ -1,0 +1,302 @@
+{
+ "seed": 5000039,
+ "script": "open at 4, keep, rise to 5 at hour 3",
+ "trace": [
+  {
+   "event": "open",
+   "day": 0,
+   "morning_price": 4,
+   "fell_yesterday": false,
+   "loaves": 12
+  },
+  {
+   "event": "hour",
+   "day": 0,
+   "hour": 0,
+   "price": 4,
+   "changed": false,
+   "old_price": null,
+   "arrivals": [
+    {
+     "id": 0,
+     "color": "blue",
+     "urgent": false
+    },
+    {
+     "id": 1,
+     "color": "blue",
+     "urgent": true
+    },
+    {
+     "id": 2,
+     "color": "blue",
+     "urgent": false
+    },
+    {
+     "id": 3,
+     "color": "blue",
+     "urgent": false
+    }
+   ],
+   "bought": [],
+   "waited": [
+    0,
+    2,
+    3
+   ],
+   "left": [
+    {
+     "id": 1,
+     "reason": "urgent"
+    }
+   ],
+   "waiting_now": [
+    0,
+    2,
+    3
+   ],
+   "loaves": 12,
+   "revenue_so_far": 0
+  },
+  {
+   "event": "hour",
+   "day": 0,
+   "hour": 1,
+   "price": 4,
+   "changed": false,
+   "old_price": null,
+   "arrivals": [
+    {
+     "id": 4,
+     "color": "red",
+     "urgent": true
+    },
+    {
+     "id": 5,
+     "color": "blue",
+     "urgent": true
+    },
+    {
+     "id": 6,
+     "color": "blue",
+     "urgent": true
+    },
+    {
+     "id": 7,
+     "color": "red",
+     "urgent": true
+    },
+    {
+     "id": 8,
+     "color": "red",
+     "urgent": true
+    },
+    {
+     "id": 9,
+     "color": "red",
+     "urgent": true
+    }
+   ],
+   "bought": [
+    4,
+    7,
+    8,
+    9
+   ],
+   "waited": [],
+   "left": [
+    {
+     "id": 5,
+     "reason": "urgent"
+    },
+    {
+     "id": 6,
+     "reason": "urgent"
+    }
+   ],
+   "waiting_now": [
+    0,
+    2,
+    3
+   ],
+   "loaves": 8,
+   "revenue_so_far": 16
+  },
+  {
+   "event": "hour",
+   "day": 0,
+   "hour": 2,
+   "price": 4,
+   "changed": false,
+   "old_price": null,
+   "arrivals": [
+    {
+     "id": 10,
+     "color": "blue",
+     "urgent": true
+    },
+    {
+     "id": 11,
+     "color": "red",
+     "urgent": true
+    }
+   ],
+   "bought": [
+    11
+   ],
+   "waited": [],
+   "left": [
+    {
+     "id": 10,
+     "reason": "urgent"
+    }
+   ],
+   "waiting_now": [
+    0,
+    2,
+    3
+   ],
+   "loaves": 7,
+   "revenue_so_far": 20
+  },
+  {
+   "event": "hour",
+   "day": 0,
+   "hour": 3,
+   "price": 5,
+   "changed": true,
+   "old_price": 4,
+   "arrivals": [
+    {
+     "id": 12,
+     "color": "blue",
+     "urgent": true
+    }
+   ],
+   "bought": [],
+   "waited": [],
+   "left": [
+    {
+     "id": 0,
+     "reason": "price_rise"
+    },
+    {
+     "id": 2,
+     "reason": "price_rise"
+    },
+    {
+     "id": 3,
+     "reason": "price_rise"
+    },
+    {
+     "id": 12,
+     "reason": "urgent"
+    }
+   ],
+   "waiting_now": [],
+   "loaves": 7,
+   "revenue_so_far": 20
+  },
+  {
+   "event": "hour",
+   "day": 0,
+   "hour": 4,
+   "price": 5,
+   "changed": false,
+   "old_price": null,
+   "arrivals": [],
+   "bought": [],
+   "waited": [],
+   "left": [],
+   "waiting_now": [],
+   "loaves": 7,
+   "revenue_so_far": 20
+  },
+  {
+   "event": "hour",
+   "day": 0,
+   "hour": 5,
+   "price": 5,
+   "changed": false,
+   "old_price": null,
+   "arrivals": [
+    {
+     "id": 13,
+     "color": "red",
+     "urgent": true
+    }
+   ],
+   "bought": [
+    13
+   ],
+   "waited": [],
+   "left": [],
+   "waiting_now": [],
+   "loaves": 6,
+   "revenue_so_far": 25
+  },
+  {
+   "event": "hour",
+   "day": 0,
+   "hour": 6,
+   "price": 5,
+   "changed": false,
+   "old_price": null,
+   "arrivals": [
+    {
+     "id": 14,
+     "color": "red",
+     "urgent": true
+    }
+   ],
+   "bought": [
+    14
+   ],
+   "waited": [],
+   "left": [],
+   "waiting_now": [],
+   "loaves": 5,
+   "revenue_so_far": 30
+  },
+  {
+   "event": "hour",
+   "day": 0,
+   "hour": 7,
+   "price": 5,
+   "changed": false,
+   "old_price": null,
+   "arrivals": [
+    {
+     "id": 15,
+     "color": "red",
+     "urgent": true
+    },
+    {
+     "id": 16,
+     "color": "blue",
+     "urgent": true
+    }
+   ],
+   "bought": [
+    15
+   ],
+   "waited": [],
+   "left": [
+    {
+     "id": 16,
+     "reason": "urgent"
+    }
+   ],
+   "waiting_now": [],
+   "loaves": 4,
+   "revenue_so_far": 35
+  },
+  {
+   "event": "close",
+   "day": 0,
+   "left": [],
+   "discarded": 4,
+   "revenue": 35
+  }
+ ]
+}

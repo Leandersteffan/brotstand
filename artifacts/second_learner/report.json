@@ -1,0 +1,415 @@
+{
+  "train_weeks": 300000,
+  "eval_weeks": 1000,
+  "train_seeds": [
+    1000000,
+    1299999
+  ],
+  "eval_seeds": [
+    9000000,
+    9000999
+  ],
+  "heldout_mean_daily_revenue": {
+    "learned": 44.05357142857143,
+    "first_learner": 44.472142857142856,
+    "always_3": 36.0,
+    "always_4": 31.941714285714287,
+    "4_then_3_at_hour_4": 37.89185714285714,
+    "always_5": 39.927142857142854
+  },
+  "heldout_change_counts": {
+    "new_learner": {
+      "days": 7000,
+      "days_drop_to_2": 828,
+      "days_raise": 86
+    },
+    "first_learner": {
+      "days": 7000,
+      "days_drop_to_2": 901,
+      "days_raise": 208
+    }
+  },
+  "snapshot": {
+    "chosen_at_week": 210000,
+    "train_seed_revenue": 44.07514285714286,
+    "scored_on_train_seeds": [
+      1000000,
+      1000499
+    ],
+    "all": [
+      {
+        "weeks_end": 150000,
+        "train_seed_revenue": 43.41314285714286
+      },
+      {
+        "weeks_end": 155000,
+        "train_seed_revenue": 43.42857142857143
+      },
+      {
+        "weeks_end": 160000,
+        "train_seed_revenue": 43.47371428571429
+      },
+      {
+        "weeks_end": 165000,
+        "train_seed_revenue": 43.43971428571429
+      },
+      {
+        "weeks_end": 170000,
+        "train_seed_revenue": 43.55885714285714
+      },
+      {
+        "weeks_end": 175000,
+        "train_seed_revenue": 43.604
+      },
+      {
+        "weeks_end": 180000,
+        "train_seed_revenue": 43.696285714285715
+      },
+      {
+        "weeks_end": 185000,
+        "train_seed_revenue": 43.690285714285714
+      },
+      {
+        "weeks_end": 190000,
+        "train_seed_revenue": 43.789142857142856
+      },
+      {
+        "weeks_end": 195000,
+        "train_seed_revenue": 44.014857142857146
+      },
+      {
+        "weeks_end": 200000,
+        "train_seed_revenue": 44.06171428571429
+      },
+      {
+        "weeks_end": 205000,
+        "train_seed_revenue": 44.071714285714286
+      },
+      {
+        "weeks_end": 210000,
+        "train_seed_revenue": 44.07514285714286
+      },
+      {
+        "weeks_end": 215000,
+        "train_seed_revenue": 43.962857142857146
+      },
+      {
+        "weeks_end": 220000,
+        "train_seed_revenue": 43.96142857142857
+      },
+      {
+        "weeks_end": 225000,
+        "train_seed_revenue": 43.96142857142857
+      },
+      {
+        "weeks_end": 230000,
+        "train_seed_revenue": 43.96228571428571
+      },
+      {
+        "weeks_end": 235000,
+        "train_seed_revenue": 43.98314285714286
+      },
+      {
+        "weeks_end": 240000,
+        "train_seed_revenue": 43.98314285714286
+      },
+      {
+        "weeks_end": 245000,
+        "train_seed_revenue": 43.982
+      },
+      {
+        "weeks_end": 250000,
+        "train_seed_revenue": 43.988285714285716
+      },
+      {
+        "weeks_end": 255000,
+        "train_seed_revenue": 43.988285714285716
+      },
+      {
+        "weeks_end": 260000,
+        "train_seed_revenue": 43.988285714285716
+      },
+      {
+        "weeks_end": 265000,
+        "train_seed_revenue": 43.988285714285716
+      },
+      {
+        "weeks_end": 270000,
+        "train_seed_revenue": 43.991142857142854
+      },
+      {
+        "weeks_end": 275000,
+        "train_seed_revenue": 43.968
+      },
+      {
+        "weeks_end": 280000,
+        "train_seed_revenue": 43.991142857142854
+      },
+      {
+        "weeks_end": 285000,
+        "train_seed_revenue": 43.991142857142854
+      },
+      {
+        "weeks_end": 290000,
+        "train_seed_revenue": 43.981142857142856
+      },
+      {
+        "weeks_end": 295000,
+        "train_seed_revenue": 43.981142857142856
+      },
+      {
+        "weeks_end": 300000,
+        "train_seed_revenue": 43.981142857142856
+      }
+    ]
+  },
+  "learning_curve_note": "mean training revenue per day per block of weeks, includes exploration",
+  "learning_curve": [
+    {
+      "weeks_end": 5000,
+      "mean_daily_revenue": 28.150685714285714
+    },
+    {
+      "weeks_end": 10000,
+      "mean_daily_revenue": 28.404257142857144
+    },
+    {
+      "weeks_end": 15000,
+      "mean_daily_revenue": 28.533342857142856
+    },
+    {
+      "weeks_end": 20000,
+      "mean_daily_revenue": 28.67462857142857
+    },
+    {
+      "weeks_end": 25000,
+      "mean_daily_revenue": 28.90797142857143
+    },
+    {
+      "weeks_end": 30000,
+      "mean_daily_revenue": 29.198742857142857
+    },
+    {
+      "weeks_end": 35000,
+      "mean_daily_revenue": 29.722914285714285
+    },
+    {
+      "weeks_end": 40000,
+      "mean_daily_revenue": 29.842514285714287
+    },
+    {
+      "weeks_end": 45000,
+      "mean_daily_revenue": 30.154657142857143
+    },
+    {
+      "weeks_end": 50000,
+      "mean_daily_revenue": 30.42477142857143
+    },
+    {
+      "weeks_end": 55000,
+      "mean_daily_revenue": 30.732657142857143
+    },
+    {
+      "weeks_end": 60000,
+      "mean_daily_revenue": 30.827314285714287
+    },
+    {
+      "weeks_end": 65000,
+      "mean_daily_revenue": 31.25774285714286
+    },
+    {
+      "weeks_end": 70000,
+      "mean_daily_revenue": 31.2624
+    },
+    {
+      "weeks_end": 75000,
+      "mean_daily_revenue": 31.648057142857144
+    },
+    {
+      "weeks_end": 80000,
+      "mean_daily_revenue": 31.969714285714286
+    },
+    {
+      "weeks_end": 85000,
+      "mean_daily_revenue": 32.384685714285716
+    },
+    {
+      "weeks_end": 90000,
+      "mean_daily_revenue": 32.423657142857145
+    },
+    {
+      "weeks_end": 95000,
+      "mean_daily_revenue": 32.93371428571429
+    },
+    {
+      "weeks_end": 100000,
+      "mean_daily_revenue": 33.4496
+    },
+    {
+      "weeks_end": 105000,
+      "mean_daily_revenue": 33.94037142857143
+    },
+    {
+      "weeks_end": 110000,
+      "mean_daily_revenue": 34.39705714285714
+    },
+    {
+      "weeks_end": 115000,
+      "mean_daily_revenue": 34.465942857142856
+    },
+    {
+      "weeks_end": 120000,
+      "mean_daily_revenue": 34.82331428571428
+    },
+    {
+      "weeks_end": 125000,
+      "mean_daily_revenue": 35.100057142857146
+    },
+    {
+      "weeks_end": 130000,
+      "mean_daily_revenue": 35.42268571428571
+    },
+    {
+      "weeks_end": 135000,
+      "mean_daily_revenue": 35.88837142857143
+    },
+    {
+      "weeks_end": 140000,
+      "mean_daily_revenue": 36.41274285714286
+    },
+    {
+      "weeks_end": 145000,
+      "mean_daily_revenue": 36.8428
+    },
+    {
+      "weeks_end": 150000,
+      "mean_daily_revenue": 37.17185714285714
+    },
+    {
+      "weeks_end": 155000,
+      "mean_daily_revenue": 37.66342857142857
+    },
+    {
+      "weeks_end": 160000,
+      "mean_daily_revenue": 37.91177142857143
+    },
+    {
+      "weeks_end": 165000,
+      "mean_daily_revenue": 38.32588571428571
+    },
+    {
+      "weeks_end": 170000,
+      "mean_daily_revenue": 38.565914285714285
+    },
+    {
+      "weeks_end": 175000,
+      "mean_daily_revenue": 39.148942857142856
+    },
+    {
+      "weeks_end": 180000,
+      "mean_daily_revenue": 39.461285714285715
+    },
+    {
+      "weeks_end": 185000,
+      "mean_daily_revenue": 39.80605714285714
+    },
+    {
+      "weeks_end": 190000,
+      "mean_daily_revenue": 40.07554285714286
+    },
+    {
+      "weeks_end": 195000,
+      "mean_daily_revenue": 40.63628571428571
+    },
+    {
+      "weeks_end": 200000,
+      "mean_daily_revenue": 41.0856
+    },
+    {
+      "weeks_end": 205000,
+      "mean_daily_revenue": 41.333914285714286
+    },
+    {
+      "weeks_end": 210000,
+      "mean_daily_revenue": 41.70234285714286
+    },
+    {
+      "weeks_end": 215000,
+      "mean_daily_revenue": 42.0248
+    },
+    {
+      "weeks_end": 220000,
+      "mean_daily_revenue": 42.3308
+    },
+    {
+      "weeks_end": 225000,
+      "mean_daily_revenue": 42.60542857142857
+    },
+    {
+      "weeks_end": 230000,
+      "mean_daily_revenue": 43.051342857142856
+    },
+    {
+      "weeks_end": 235000,
+      "mean_daily_revenue": 43.13802857142857
+    },
+    {
+      "weeks_end": 240000,
+      "mean_daily_revenue": 43.13485714285714
+    },
+    {
+      "weeks_end": 245000,
+      "mean_daily_revenue": 43.13982857142857
+    },
+    {
+      "weeks_end": 250000,
+      "mean_daily_revenue": 43.101571428571425
+    },
+    {
+      "weeks_end": 255000,
+      "mean_daily_revenue": 43.07582857142857
+    },
+    {
+      "weeks_end": 260000,
+      "mean_daily_revenue": 43.135
+    },
+    {
+      "weeks_end": 265000,
+      "mean_daily_revenue": 43.0792
+    },
+    {
+      "weeks_end": 270000,
+      "mean_daily_revenue": 43.15654285714286
+    },
+    {
+      "weeks_end": 275000,
+      "mean_daily_revenue": 43.156485714285715
+    },
+    {
+      "weeks_end": 280000,
+      "mean_daily_revenue": 43.09577142857143
+    },
+    {
+      "weeks_end": 285000,
+      "mean_daily_revenue": 43.163828571428574
+    },
+    {
+      "weeks_end": 290000,
+      "mean_daily_revenue": 43.06662857142857
+    },
+    {
+      "weeks_end": 295000,
+      "mean_daily_revenue": 43.11645714285714
+    },
+    {
+      "weeks_end": 300000,
+      "mean_daily_revenue": 43.093314285714285
+    }
+  ],
+  "exported_week": {
+    "seed": 9000000,
+    "choice": "both",
+    "learned_drops_price": true,
+    "learned_price_drops": 7
+  }
+}

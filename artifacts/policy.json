@@ -1,0 +1,9 @@
+{
+  "kind": "schedule",
+  "rule": "open at 5, change to 3 at hour 7",
+  "open_price": 5,
+  "change_hour": 7,
+  "new_price": 3,
+  "min_loaves": 0,
+  "min_waiting": 0
+}

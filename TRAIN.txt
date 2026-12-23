@@ -1,0 +1,22 @@
+Setup (once, from this folder):
+  Windows: py -3 -m venv .venv
+  macOS or Linux: python3 -m venv .venv
+
+Install the test runner:
+  Windows: .venv/Scripts/python -m pip install -r requirements.txt
+  macOS or Linux: .venv/bin/python -m pip install -r requirements.txt
+
+Tests:
+  Windows: .venv/Scripts/python -m pytest
+  macOS or Linux: .venv/bin/python -m pytest
+
+Page:
+  Windows: py -3 serve.py
+  macOS or Linux: python3 serve.py
+  open http://127.0.0.1:8765/web/
+
+Published strategy search. Writes into artifacts/ unless --out is set:
+  PYTHONPATH=src .venv/Scripts/python -m brotstand.search --select-weeks 1000 --eval-weeks 1000
+
+Older Monte Carlo run, kept so the README history can be reproduced:
+  PYTHONPATH=src .venv/Scripts/python -m brotstand.train --weeks 300000 --eval-weeks 1000 --out artifacts/montecarlo

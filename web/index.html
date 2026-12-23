@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brotstand</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="title">
+      <h1>Brotstand</h1>
+      <p class="sub">Twelve loaves, eight hours, one sign that may change once a day.</p>
+    </div>
+    <div class="weekinfo" id="weekinfo"></div>
+  </header>
+
+  <div id="message" class="message" hidden></div>
+
+  <p class="note" id="methodNote">
+    <b>Learned</b> is the Monte Carlo agent after 300,000 weeks. It opens at 5, still sometimes drops to 2, and averages 44.47 a day.
+    <b>Search</b> later compared 565 short rules on training weeks and kept the best: open at 5, drop to 3 in the last hour, 47.43 a day.
+    The same rule was already known as a hand comparison. Search selected it from the list.
+  </p>
+
+  <div class="scores" id="scores" hidden></div>
+
+  <section class="controls" aria-label="Controls">
+    <div class="group" role="group" aria-label="Player">
+      <span class="glabel">Player</span>
+      <div class="seg" id="players">
+        <button type="button" data-player="untrained">Untrained</button>
+        <button type="button" data-player="always_3">Always 3</button>
+        <button type="button" data-player="drop_at_noon">Drop at noon</button>
+        <button type="button" data-player="learned">Learned</button>
+        <button type="button" data-player="searched">Search</button>
+      </div>
+    </div>
+    <div class="group" role="group" aria-label="Day">
+      <span class="glabel">Day of the week</span>
+      <div class="seg days" id="days"></div>
+    </div>
+    <div class="group play" role="group" aria-label="Playback">
+      <span class="glabel">Playback</span>
+      <div class="row">
+        <button type="button" id="btnPlay" class="primary" aria-label="Play">▶ Play</button>
+        <button type="button" id="btnRestart" title="Restart the day">↺ Restart</button>
+        <label class="speed">Speed
+          <select id="speed">
+            <option value="0.5">0.5×</option>
+            <option value="1" selected>1×</option>
+            <option value="2">2×</option>
+            <option value="4">4×</option>
+          </select>
+        </label>
+        <button type="button" id="btnRise" class="rise" title="Plays artifacts/rise_day.json">Price rise</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="status" aria-label="Day status">
+    <div class="stat"><span class="k">Player</span><span class="v" id="sMode">–</span></div>
+    <div class="stat"><span class="k">Hour</span><span class="v" id="sHour">–</span></div>
+    <div class="stat"><span class="k">Price</span><span class="v" id="sPrice">–</span></div>
+    <div class="stat"><span class="k">Loaves</span><span class="v" id="sLoaves">–</span></div>
+    <div class="stat"><span class="k">Revenue so far</span><span class="v" id="sRevenue">–</span></div>
+    <div class="stat"><span class="k">Price fell yesterday?</span><span class="v" id="sFell">–</span></div>
+  </section>
+
+  <main class="stage">
+    <svg id="scene" viewBox="0 0 1000 560" role="img" aria-label="Street scene with a bread stand"></svg>
+    <ol class="hours" id="hours" aria-label="Hours of the day"></ol>
+    <p class="caption" id="caption" aria-live="polite">Loading…</p>
+    <p class="hint" id="hint"></p>
+  </main>
+
+  <section class="cards">
+    <article class="card legend">
+      <h2>Who comes to the stand?</h2>
+      <ul>
+        <li><svg viewBox="-18 -92 36 96" class="mini" data-color="blue" aria-hidden="true"></svg>
+          <span><b>Blue</b> pays at most <b>3</b>.</span></li>
+        <li><svg viewBox="-18 -92 36 96" class="mini" data-color="red" aria-hidden="true"></svg>
+          <span><b>Red</b> pays at most <b>5</b>.</span></li>
+        <li><span class="badge urgent">!</span>
+          <span><b>Urgent</b>: leaves if the sign is too expensive.</span></li>
+        <li><span class="badge waiting">…</span>
+          <span><b>Waiting</b>: steps aside. If the price later falls to their limit, they buy. If it rises, they leave.</span></li>
+      </ul>
+      <p class="small">The scene shows only what the recording contains. Nothing is invented.</p>
+    </article>
+
+    <article class="card">
+      <h2>Learning curve of the first learner</h2>
+      <div class="chart" id="curve"></div>
+      <p class="small" id="curveNote"></p>
+    </article>
+
+    <article class="card">
+      <h2>Revenue per day on unseen test weeks</h2>
+      <div class="chart" id="heldout"></div>
+      <p class="small" id="heldoutNote"></p>
+    </article>
+  </section>
+
+  <div id="tip" class="tip" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,108 @@
+{
+  "train_weeks": 300000,
+  "eval_weeks": 1000,
+  "train_seeds": [
+    1000000,
+    1299999
+  ],
+  "eval_seeds": [
+    9000000,
+    9000999
+  ],
+  "heldout_mean_daily_revenue": {
+    "learned": 44.472142857142856,
+    "always_3": 36.0,
+    "always_4": 31.941714285714287,
+    "4_then_3_at_hour_4": 37.89185714285714,
+    "always_5": 39.927142857142854
+  },
+  "learning_curve_note": "mean training revenue per day per block of weeks, includes exploration",
+  "learning_curve": [
+    {
+      "weeks_end": 15000,
+      "mean_daily_revenue": 28.409742857142856
+    },
+    {
+      "weeks_end": 30000,
+      "mean_daily_revenue": 29.155771428571427
+    },
+    {
+      "weeks_end": 45000,
+      "mean_daily_revenue": 30.135180952380953
+    },
+    {
+      "weeks_end": 60000,
+      "mean_daily_revenue": 30.87129523809524
+    },
+    {
+      "weeks_end": 75000,
+      "mean_daily_revenue": 31.913095238095238
+    },
+    {
+      "weeks_end": 90000,
+      "mean_daily_revenue": 33.33338095238095
+    },
+    {
+      "weeks_end": 105000,
+      "mean_daily_revenue": 34.776628571428574
+    },
+    {
+      "weeks_end": 120000,
+      "mean_daily_revenue": 36.24856190476191
+    },
+    {
+      "weeks_end": 135000,
+      "mean_daily_revenue": 37.5246
+    },
+    {
+      "weeks_end": 150000,
+      "mean_daily_revenue": 38.751019047619046
+    },
+    {
+      "weeks_end": 165000,
+      "mean_daily_revenue": 40.002228571428574
+    },
+    {
+      "weeks_end": 180000,
+      "mean_daily_revenue": 41.229238095238095
+    },
+    {
+      "weeks_end": 195000,
+      "mean_daily_revenue": 42.52322857142857
+    },
+    {
+      "weeks_end": 210000,
+      "mean_daily_revenue": 43.44586666666667
+    },
+    {
+      "weeks_end": 225000,
+      "mean_daily_revenue": 43.387142857142855
+    },
+    {
+      "weeks_end": 240000,
+      "mean_daily_revenue": 43.372104761904765
+    },
+    {
+      "weeks_end": 255000,
+      "mean_daily_revenue": 43.34244761904762
+    },
+    {
+      "weeks_end": 270000,
+      "mean_daily_revenue": 43.34264761904762
+    },
+    {
+      "weeks_end": 285000,
+      "mean_daily_revenue": 43.34713333333333
+    },
+    {
+      "weeks_end": 300000,
+      "mean_daily_revenue": 43.44581904761905
+    }
+  ],
+  "exported_week": {
+    "seed": 9000000,
+    "choice": "both",
+    "learned_drops_price": true,
+    "learned_price_drops": 5
+  }
+}

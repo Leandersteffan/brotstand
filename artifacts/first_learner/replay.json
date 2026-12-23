@@ -1,0 +1,7668 @@
+{
+ "report": {
+  "train_weeks": 300000,
+  "eval_weeks": 1000,
+  "train_seeds": [
+   1000000,
+   1299999
+  ],
+  "eval_seeds": [
+   9000000,
+   9000999
+  ],
+  "heldout_mean_daily_revenue": {
+   "learned": 44.472142857142856,
+   "always_3": 36.0,
+   "always_4": 31.941714285714287,
+   "4_then_3_at_hour_4": 37.89185714285714,
+   "always_5": 39.927142857142854
+  },
+  "learning_curve_note": "mean training revenue per day per block of weeks, includes exploration",
+  "learning_curve": [
+   {
+    "weeks_end": 15000,
+    "mean_daily_revenue": 28.409742857142856
+   },
+   {
+    "weeks_end": 30000,
+    "mean_daily_revenue": 29.155771428571427
+   },
+   {
+    "weeks_end": 45000,
+    "mean_daily_revenue": 30.135180952380953
+   },
+   {
+    "weeks_end": 60000,
+    "mean_daily_revenue": 30.87129523809524
+   },
+   {
+    "weeks_end": 75000,
+    "mean_daily_revenue": 31.913095238095238
+   },
+   {
+    "weeks_end": 90000,
+    "mean_daily_revenue": 33.33338095238095
+   },
+   {
+    "weeks_end": 105000,
+    "mean_daily_revenue": 34.776628571428574
+   },
+   {
+    "weeks_end": 120000,
+    "mean_daily_revenue": 36.24856190476191
+   },
+   {
+    "weeks_end": 135000,
+    "mean_daily_revenue": 37.5246
+   },
+   {
+    "weeks_end": 150000,
+    "mean_daily_revenue": 38.751019047619046
+   },
+   {
+    "weeks_end": 165000,
+    "mean_daily_revenue": 40.002228571428574
+   },
+   {
+    "weeks_end": 180000,
+    "mean_daily_revenue": 41.229238095238095
+   },
+   {
+    "weeks_end": 195000,
+    "mean_daily_revenue": 42.52322857142857
+   },
+   {
+    "weeks_end": 210000,
+    "mean_daily_revenue": 43.44586666666667
+   },
+   {
+    "weeks_end": 225000,
+    "mean_daily_revenue": 43.387142857142855
+   },
+   {
+    "weeks_end": 240000,
+    "mean_daily_revenue": 43.372104761904765
+   },
+   {
+    "weeks_end": 255000,
+    "mean_daily_revenue": 43.34244761904762
+   },
+   {
+    "weeks_end": 270000,
+    "mean_daily_revenue": 43.34264761904762
+   },
+   {
+    "weeks_end": 285000,
+    "mean_daily_revenue": 43.34713333333333
+   },
+   {
+    "weeks_end": 300000,
+    "mean_daily_revenue": 43.44581904761905
+   }
+  ],
+  "exported_week": {
+   "seed": 9000000,
+   "choice": "both",
+   "learned_drops_price": true,
+   "learned_price_drops": 5
+  }
+ },
+ "week_seed": 9000000,
+ "week_choice": "both",
+ "players": {
+  "untrained": {
+   "week_revenue": 208,
+   "day_revenues": [
+    28,
+    24,
+    36,
+    36,
+    48,
+    0,
+    36
+   ],
+   "price_drops": 5,
+   "drops_followed_by_waiter_buying": 0,
+   "trace": [
+    {
+     "event": "open",
+     "day": 0,
+     "morning_price": 5,
+     "fell_yesterday": false,
+     "loaves": 12
+    },
+    {
+     "event": "hour",
+     "day": 0,
+     "hour": 0,
+     "price": 4,
+     "changed": true,
+     "old_price": 5,
+     "arrivals": [
+      {
+       "id": 0,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 1,
+       "color": "blue",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      0
+     ],
+     "waited": [],
+     "left": [
+      {
+       "id": 1,
+       "reason": "urgent"
+      }
+     ],
+     "waiting_now": [],
+     "loaves": 11,
+     "revenue_so_far": 4
+    },
+    {
+     "event": "hour",
+     "day": 0,
+     "hour": 1,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 2,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 3,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 4,
+       "color": "red",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      2,
+      4
+     ],
+     "waited": [],
+     "left": [
+      {
+       "id": 3,
+       "reason": "urgent"
+      }
+     ],
+     "waiting_now": [],
+     "loaves": 9,
+     "revenue_so_far": 12
+    },
+    {
+     "event": "hour",
+     "day": 0,
+     "hour": 2,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 5,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 6,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 7,
+       "color": "blue",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      6
+     ],
+     "waited": [],
+     "left": [
+      {
+       "id": 5,
+       "reason": "urgent"
+      },
+      {
+       "id": 7,
+       "reason": "urgent"
+      }
+     ],
+     "waiting_now": [],
+     "loaves": 8,
+     "revenue_so_far": 16
+    },
+    {
+     "event": "hour",
+     "day": 0,
+     "hour": 3,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 8,
+       "color": "red",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      8
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 7,
+     "revenue_so_far": 20
+    },
+    {
+     "event": "hour",
+     "day": 0,
+     "hour": 4,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [],
+     "bought": [],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 7,
+     "revenue_so_far": 20
+    },
+    {
+     "event": "hour",
+     "day": 0,
+     "hour": 5,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 9,
+       "color": "red",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      9
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 6,
+     "revenue_so_far": 24
+    },
+    {
+     "event": "hour",
+     "day": 0,
+     "hour": 6,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 10,
+       "color": "blue",
+       "urgent": false
+      }
+     ],
+     "bought": [],
+     "waited": [
+      10
+     ],
+     "left": [],
+     "waiting_now": [
+      10
+     ],
+     "loaves": 6,
+     "revenue_so_far": 24
+    },
+    {
+     "event": "hour",
+     "day": 0,
+     "hour": 7,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 11,
+       "color": "red",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      11
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [
+      10
+     ],
+     "loaves": 5,
+     "revenue_so_far": 28
+    },
+    {
+     "event": "close",
+     "day": 0,
+     "left": [
+      {
+       "id": 10,
+       "reason": "closing"
+      }
+     ],
+     "discarded": 5,
+     "revenue": 28
+    },
+    {
+     "event": "open",
+     "day": 1,
+     "morning_price": 6,
+     "fell_yesterday": true,
+     "loaves": 12
+    },
+    {
+     "event": "hour",
+     "day": 1,
+     "hour": 0,
+     "price": 2,
+     "changed": true,
+     "old_price": 6,
+     "arrivals": [
+      {
+       "id": 0,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 1,
+       "color": "red",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      0,
+      1
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 10,
+     "revenue_so_far": 4
+    },
+    {
+     "event": "hour",
+     "day": 1,
+     "hour": 1,
+     "price": 2,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 2,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 3,
+       "color": "blue",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      2,
+      3
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 8,
+     "revenue_so_far": 8
+    },
+    {
+     "event": "hour",
+     "day": 1,
+     "hour": 2,
+     "price": 2,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [],
+     "bought": [],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 8,
+     "revenue_so_far": 8
+    },
+    {
+     "event": "hour",
+     "day": 1,
+     "hour": 3,
+     "price": 2,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [],
+     "bought": [],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 8,
+     "revenue_so_far": 8
+    },
+    {
+     "event": "hour",
+     "day": 1,
+     "hour": 4,
+     "price": 2,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 4,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 5,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 6,
+       "color": "blue",
+       "urgent": false
+      },
+      {
+       "id": 7,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 8,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 9,
+       "color": "red",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 2,
+     "revenue_so_far": 20
+    },
+    {
+     "event": "hour",
+     "day": 1,
+     "hour": 5,
+     "price": 2,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 10,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 11,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 12,
+       "color": "blue",
+       "urgent": false
+      },
+      {
+       "id": 13,
+       "color": "blue",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      10,
+      11
+     ],
+     "waited": [],
+     "left": [
+      {
+       "id": 12,
+       "reason": "sold_out"
+      },
+      {
+       "id": 13,
+       "reason": "sold_out"
+      }
+     ],
+     "waiting_now": [],
+     "loaves": 0,
+     "revenue_so_far": 24
+    },
+    {
+     "event": "hour",
+     "day": 1,
+     "hour": 6,
+     "price": 2,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [],
+     "bought": [],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 0,
+     "revenue_so_far": 24
+    },
+    {
+     "event": "hour",
+     "day": 1,
+     "hour": 7,
+     "price": 2,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 14,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 15,
+       "color": "blue",
+       "urgent": false
+      }
+     ],
+     "bought": [],
+     "waited": [],
+     "left": [
+      {
+       "id": 14,
+       "reason": "sold_out"
+      },
+      {
+       "id": 15,
+       "reason": "sold_out"
+      }
+     ],
+     "waiting_now": [],
+     "loaves": 0,
+     "revenue_so_far": 24
+    },
+    {
+     "event": "close",
+     "day": 1,
+     "left": [],
+     "discarded": 0,
+     "revenue": 24
+    },
+    {
+     "event": "open",
+     "day": 2,
+     "morning_price": 2,
+     "fell_yesterday": true,
+     "loaves": 12
+    },
+    {
+     "event": "hour",
+     "day": 2,
+     "hour": 0,
+     "price": 2,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [],
+     "bought": [],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 12,
+     "revenue_so_far": 0
+    },
+    {
+     "event": "hour",
+     "day": 2,
+     "hour": 1,
+     "price": 4,
+     "changed": true,
+     "old_price": 2,
+     "arrivals": [
+      {
+       "id": 0,
+       "color": "blue",
+       "urgent": false
+      }
+     ],
+     "bought": [],
+     "waited": [
+      0
+     ],
+     "left": [],
+     "waiting_now": [
+      0
+     ],
+     "loaves": 12,
+     "revenue_so_far": 0
+    },
+    {
+     "event": "hour",
+     "day": 2,
+     "hour": 2,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 1,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 2,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 3,
+       "color": "red",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      1,
+      2,
+      3
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [
+      0
+     ],
+     "loaves": 9,
+     "revenue_so_far": 12
+    },
+    {
+     "event": "hour",
+     "day": 2,
+     "hour": 3,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 4,
+       "color": "red",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      4
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [
+      0
+     ],
+     "loaves": 8,
+     "revenue_so_far": 16
+    },
+    {
+     "event": "hour",
+     "day": 2,
+     "hour": 4,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 5,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 6,
+       "color": "blue",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      5
+     ],
+     "waited": [
+      6
+     ],
+     "left": [],
+     "waiting_now": [
+      0,
+      6
+     ],
+     "loaves": 7,
+     "revenue_so_far": 20
+    },
+    {
+     "event": "hour",
+     "day": 2,
+     "hour": 5,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 7,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 8,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 9,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 10,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 11,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 12,
+       "color": "blue",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      7,
+      8,
+      10
+     ],
+     "waited": [],
+     "left": [
+      {
+       "id": 9,
+       "reason": "urgent"
+      },
+      {
+       "id": 11,
+       "reason": "urgent"
+      },
+      {
+       "id": 12,
+       "reason": "urgent"
+      }
+     ],
+     "waiting_now": [
+      0,
+      6
+     ],
+     "loaves": 4,
+     "revenue_so_far": 32
+    },
+    {
+     "event": "hour",
+     "day": 2,
+     "hour": 6,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 13,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 14,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 15,
+       "color": "blue",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      14
+     ],
+     "waited": [
+      15
+     ],
+     "left": [
+      {
+       "id": 13,
+       "reason": "urgent"
+      }
+     ],
+     "waiting_now": [
+      0,
+      6,
+      15
+     ],
+     "loaves": 3,
+     "revenue_so_far": 36
+    },
+    {
+     "event": "hour",
+     "day": 2,
+     "hour": 7,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [],
+     "bought": [],
+     "waited": [],
+     "left": [],
+     "waiting_now": [
+      0,
+      6,
+      15
+     ],
+     "loaves": 3,
+     "revenue_so_far": 36
+    },
+    {
+     "event": "close",
+     "day": 2,
+     "left": [
+      {
+       "id": 0,
+       "reason": "closing"
+      },
+      {
+       "id": 6,
+       "reason": "closing"
+      },
+      {
+       "id": 15,
+       "reason": "closing"
+      }
+     ],
+     "discarded": 3,
+     "revenue": 36
+    },
+    {
+     "event": "open",
+     "day": 3,
+     "morning_price": 6,
+     "fell_yesterday": false,
+     "loaves": 12
+    },
+    {
+     "event": "hour",
+     "day": 3,
+     "hour": 0,
+     "price": 4,
+     "changed": true,
+     "old_price": 6,
+     "arrivals": [
+      {
+       "id": 0,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 1,
+       "color": "red",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      0,
+      1
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 10,
+     "revenue_so_far": 8
+    },
+    {
+     "event": "hour",
+     "day": 3,
+     "hour": 1,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 2,
+       "color": "blue",
+       "urgent": false
+      },
+      {
+       "id": 3,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 4,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 5,
+       "color": "blue",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      3,
+      4
+     ],
+     "waited": [
+      2
+     ],
+     "left": [
+      {
+       "id": 5,
+       "reason": "urgent"
+      }
+     ],
+     "waiting_now": [
+      2
+     ],
+     "loaves": 8,
+     "revenue_so_far": 16
+    },
+    {
+     "event": "hour",
+     "day": 3,
+     "hour": 2,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 6,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 7,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 8,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 9,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 10,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 11,
+       "color": "red",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      10,
+      11
+     ],
+     "waited": [],
+     "left": [
+      {
+       "id": 6,
+       "reason": "urgent"
+      },
+      {
+       "id": 7,
+       "reason": "urgent"
+      },
+      {
+       "id": 8,
+       "reason": "urgent"
+      },
+      {
+       "id": 9,
+       "reason": "urgent"
+      }
+     ],
+     "waiting_now": [
+      2
+     ],
+     "loaves": 6,
+     "revenue_so_far": 24
+    },
+    {
+     "event": "hour",
+     "day": 3,
+     "hour": 3,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 12,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 13,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 14,
+       "color": "red",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      13,
+      14
+     ],
+     "waited": [],
+     "left": [
+      {
+       "id": 12,
+       "reason": "urgent"
+      }
+     ],
+     "waiting_now": [
+      2
+     ],
+     "loaves": 4,
+     "revenue_so_far": 32
+    },
+    {
+     "event": "hour",
+     "day": 3,
+     "hour": 4,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 15,
+       "color": "red",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      15
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [
+      2
+     ],
+     "loaves": 3,
+     "revenue_so_far": 36
+    },
+    {
+     "event": "hour",
+     "day": 3,
+     "hour": 5,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 16,
+       "color": "blue",
+       "urgent": true
+      }
+     ],
+     "bought": [],
+     "waited": [],
+     "left": [
+      {
+       "id": 16,
+       "reason": "urgent"
+      }
+     ],
+     "waiting_now": [
+      2
+     ],
+     "loaves": 3,
+     "revenue_so_far": 36
+    },
+    {
+     "event": "hour",
+     "day": 3,
+     "hour": 6,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [],
+     "bought": [],
+     "waited": [],
+     "left": [],
+     "waiting_now": [
+      2
+     ],
+     "loaves": 3,
+     "revenue_so_far": 36
+    },
+    {
+     "event": "hour",
+     "day": 3,
+     "hour": 7,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 17,
+       "color": "blue",
+       "urgent": false
+      },
+      {
+       "id": 18,
+       "color": "blue",
+       "urgent": true
+      }
+     ],
+     "bought": [],
+     "waited": [
+      17
+     ],
+     "left": [
+      {
+       "id": 18,
+       "reason": "urgent"
+      }
+     ],
+     "waiting_now": [
+      2,
+      17
+     ],
+     "loaves": 3,
+     "revenue_so_far": 36
+    },
+    {
+     "event": "close",
+     "day": 3,
+     "left": [
+      {
+       "id": 2,
+       "reason": "closing"
+      },
+      {
+       "id": 17,
+       "reason": "closing"
+      }
+     ],
+     "discarded": 3,
+     "revenue": 36
+    },
+    {
+     "event": "open",
+     "day": 4,
+     "morning_price": 6,
+     "fell_yesterday": true,
+     "loaves": 12
+    },
+    {
+     "event": "hour",
+     "day": 4,
+     "hour": 0,
+     "price": 4,
+     "changed": true,
+     "old_price": 6,
+     "arrivals": [],
+     "bought": [],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 12,
+     "revenue_so_far": 0
+    },
+    {
+     "event": "hour",
+     "day": 4,
+     "hour": 1,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 0,
+       "color": "blue",
+       "urgent": false
+      },
+      {
+       "id": 1,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 2,
+       "color": "blue",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      1
+     ],
+     "waited": [
+      0,
+      2
+     ],
+     "left": [],
+     "waiting_now": [
+      0,
+      2
+     ],
+     "loaves": 11,
+     "revenue_so_far": 4
+    },
+    {
+     "event": "hour",
+     "day": 4,
+     "hour": 2,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 3,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 4,
+       "color": "blue",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      3
+     ],
+     "waited": [
+      4
+     ],
+     "left": [],
+     "waiting_now": [
+      0,
+      2,
+      4
+     ],
+     "loaves": 10,
+     "revenue_so_far": 8
+    },
+    {
+     "event": "hour",
+     "day": 4,
+     "hour": 3,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [],
+     "bought": [],
+     "waited": [],
+     "left": [],
+     "waiting_now": [
+      0,
+      2,
+      4
+     ],
+     "loaves": 10,
+     "revenue_so_far": 8
+    },
+    {
+     "event": "hour",
+     "day": 4,
+     "hour": 4,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 5,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 6,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 7,
+       "color": "red",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      5,
+      7
+     ],
+     "waited": [],
+     "left": [
+      {
+       "id": 6,
+       "reason": "urgent"
+      }
+     ],
+     "waiting_now": [
+      0,
+      2,
+      4
+     ],
+     "loaves": 8,
+     "revenue_so_far": 16
+    },
+    {
+     "event": "hour",
+     "day": 4,
+     "hour": 5,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 8,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 9,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 10,
+       "color": "red",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      8,
+      9,
+      10
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [
+      0,
+      2,
+      4
+     ],
+     "loaves": 5,
+     "revenue_so_far": 28
+    },
+    {
+     "event": "hour",
+     "day": 4,
+     "hour": 6,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 11,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 12,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 13,
+       "color": "blue",
+       "urgent": false
+      },
+      {
+       "id": 14,
+       "color": "blue",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      11,
+      12
+     ],
+     "waited": [
+      13
+     ],
+     "left": [
+      {
+       "id": 14,
+       "reason": "urgent"
+      }
+     ],
+     "waiting_now": [
+      0,
+      2,
+      4,
+      13
+     ],
+     "loaves": 3,
+     "revenue_so_far": 36
+    },
+    {
+     "event": "hour",
+     "day": 4,
+     "hour": 7,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 15,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 16,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 17,
+       "color": "red",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      15,
+      16,
+      17
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [
+      0,
+      2,
+      4,
+      13
+     ],
+     "loaves": 0,
+     "revenue_so_far": 48
+    },
+    {
+     "event": "close",
+     "day": 4,
+     "left": [
+      {
+       "id": 0,
+       "reason": "closing"
+      },
+      {
+       "id": 2,
+       "reason": "closing"
+      },
+      {
+       "id": 4,
+       "reason": "closing"
+      },
+      {
+       "id": 13,
+       "reason": "closing"
+      }
+     ],
+     "discarded": 0,
+     "revenue": 48
+    },
+    {
+     "event": "open",
+     "day": 5,
+     "morning_price": 3,
+     "fell_yesterday": true,
+     "loaves": 12
+    },
+    {
+     "event": "hour",
+     "day": 5,
+     "hour": 0,
+     "price": 6,
+     "changed": true,
+     "old_price": 3,
+     "arrivals": [
+      {
+       "id": 0,
+       "color": "red",
+       "urgent": true
+      }
+     ],
+     "bought": [],
+     "waited": [],
+     "left": [
+      {
+       "id": 0,
+       "reason": "urgent"
+      }
+     ],
+     "waiting_now": [],
+     "loaves": 12,
+     "revenue_so_far": 0
+    },
+    {
+     "event": "hour",
+     "day": 5,
+     "hour": 1,
+     "price": 6,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 1,
+       "color": "blue",
+       "urgent": false
+      }
+     ],
+     "bought": [],
+     "waited": [
+      1
+     ],
+     "left": [],
+     "waiting_now": [
+      1
+     ],
+     "loaves": 12,
+     "revenue_so_far": 0
+    },
+    {
+     "event": "hour",
+     "day": 5,
+     "hour": 2,
+     "price": 6,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [],
+     "bought": [],
+     "waited": [],
+     "left": [],
+     "waiting_now": [
+      1
+     ],
+     "loaves": 12,
+     "revenue_so_far": 0
+    },
+    {
+     "event": "hour",
+     "day": 5,
+     "hour": 3,
+     "price": 6,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 2,
+       "color": "blue",
+       "urgent": true
+      }
+     ],
+     "bought": [],
+     "waited": [],
+     "left": [
+      {
+       "id": 2,
+       "reason": "urgent"
+      }
+     ],
+     "waiting_now": [
+      1
+     ],
+     "loaves": 12,
+     "revenue_so_far": 0
+    },
+    {
+     "event": "hour",
+     "day": 5,
+     "hour": 4,
+     "price": 6,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 3,
+       "color": "blue",
+       "urgent": false
+      },
+      {
+       "id": 4,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 5,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 6,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 7,
+       "color": "blue",
+       "urgent": false
+      },
+      {
+       "id": 8,
+       "color": "red",
+       "urgent": false
+      }
+     ],
+     "bought": [],
+     "waited": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "left": [],
+     "waiting_now": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "loaves": 12,
+     "revenue_so_far": 0
+    },
+    {
+     "event": "hour",
+     "day": 5,
+     "hour": 5,
+     "price": 6,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 9,
+       "color": "blue",
+       "urgent": false
+      }
+     ],
+     "bought": [],
+     "waited": [
+      9
+     ],
+     "left": [],
+     "waiting_now": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "loaves": 12,
+     "revenue_so_far": 0
+    },
+    {
+     "event": "hour",
+     "day": 5,
+     "hour": 6,
+     "price": 6,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 10,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 11,
+       "color": "red",
+       "urgent": true
+      }
+     ],
+     "bought": [],
+     "waited": [
+      10
+     ],
+     "left": [
+      {
+       "id": 11,
+       "reason": "urgent"
+      }
+     ],
+     "waiting_now": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "loaves": 12,
+     "revenue_so_far": 0
+    },
+    {
+     "event": "hour",
+     "day": 5,
+     "hour": 7,
+     "price": 6,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 12,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 13,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 14,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 15,
+       "color": "blue",
+       "urgent": true
+      }
+     ],
+     "bought": [],
+     "waited": [
+      12,
+      13
+     ],
+     "left": [
+      {
+       "id": 14,
+       "reason": "urgent"
+      },
+      {
+       "id": 15,
+       "reason": "urgent"
+      }
+     ],
+     "waiting_now": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12,
+      13
+     ],
+     "loaves": 12,
+     "revenue_so_far": 0
+    },
+    {
+     "event": "close",
+     "day": 5,
+     "left": [
+      {
+       "id": 1,
+       "reason": "closing"
+      },
+      {
+       "id": 3,
+       "reason": "closing"
+      },
+      {
+       "id": 4,
+       "reason": "closing"
+      },
+      {
+       "id": 5,
+       "reason": "closing"
+      },
+      {
+       "id": 6,
+       "reason": "closing"
+      },
+      {
+       "id": 7,
+       "reason": "closing"
+      },
+      {
+       "id": 8,
+       "reason": "closing"
+      },
+      {
+       "id": 9,
+       "reason": "closing"
+      },
+      {
+       "id": 10,
+       "reason": "closing"
+      },
+      {
+       "id": 12,
+       "reason": "closing"
+      },
+      {
+       "id": 13,
+       "reason": "closing"
+      }
+     ],
+     "discarded": 12,
+     "revenue": 0
+    },
+    {
+     "event": "open",
+     "day": 6,
+     "morning_price": 6,
+     "fell_yesterday": false,
+     "loaves": 12
+    },
+    {
+     "event": "hour",
+     "day": 6,
+     "hour": 0,
+     "price": 3,
+     "changed": true,
+     "old_price": 6,
+     "arrivals": [
+      {
+       "id": 0,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 1,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 2,
+       "color": "red",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      0,
+      1,
+      2
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 9,
+     "revenue_so_far": 9
+    },
+    {
+     "event": "hour",
+     "day": 6,
+     "hour": 1,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 3,
+       "color": "blue",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      3
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 8,
+     "revenue_so_far": 12
+    },
+    {
+     "event": "hour",
+     "day": 6,
+     "hour": 2,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 4,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 5,
+       "color": "blue",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      4,
+      5
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 6,
+     "revenue_so_far": 18
+    },
+    {
+     "event": "hour",
+     "day": 6,
+     "hour": 3,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 6,
+       "color": "red",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      6
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 5,
+     "revenue_so_far": 21
+    },
+    {
+     "event": "hour",
+     "day": 6,
+     "hour": 4,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 7,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 8,
+       "color": "red",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      7,
+      8
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 3,
+     "revenue_so_far": 27
+    },
+    {
+     "event": "hour",
+     "day": 6,
+     "hour": 5,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 9,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 10,
+       "color": "blue",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      9,
+      10
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 1,
+     "revenue_so_far": 33
+    },
+    {
+     "event": "hour",
+     "day": 6,
+     "hour": 6,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [],
+     "bought": [],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 1,
+     "revenue_so_far": 33
+    },
+    {
+     "event": "hour",
+     "day": 6,
+     "hour": 7,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 11,
+       "color": "red",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      11
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 0,
+     "revenue_so_far": 36
+    },
+    {
+     "event": "close",
+     "day": 6,
+     "left": [],
+     "discarded": 0,
+     "revenue": 36
+    }
+   ]
+  },
+  "always_3": {
+   "week_revenue": 252,
+   "day_revenues": [
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36
+   ],
+   "price_drops": 0,
+   "drops_followed_by_waiter_buying": 0,
+   "trace": [
+    {
+     "event": "open",
+     "day": 0,
+     "morning_price": 3,
+     "fell_yesterday": false,
+     "loaves": 12
+    },
+    {
+     "event": "hour",
+     "day": 0,
+     "hour": 0,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 0,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 1,
+       "color": "blue",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      0,
+      1
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 10,
+     "revenue_so_far": 6
+    },
+    {
+     "event": "hour",
+     "day": 0,
+     "hour": 1,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 2,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 3,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 4,
+       "color": "red",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      2,
+      3,
+      4
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 7,
+     "revenue_so_far": 15
+    },
+    {
+     "event": "hour",
+     "day": 0,
+     "hour": 2,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 5,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 6,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 7,
+       "color": "blue",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      5,
+      6,
+      7
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 4,
+     "revenue_so_far": 24
+    },
+    {
+     "event": "hour",
+     "day": 0,
+     "hour": 3,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 8,
+       "color": "red",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      8
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 3,
+     "revenue_so_far": 27
+    },
+    {
+     "event": "hour",
+     "day": 0,
+     "hour": 4,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [],
+     "bought": [],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 3,
+     "revenue_so_far": 27
+    },
+    {
+     "event": "hour",
+     "day": 0,
+     "hour": 5,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 9,
+       "color": "red",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      9
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 2,
+     "revenue_so_far": 30
+    },
+    {
+     "event": "hour",
+     "day": 0,
+     "hour": 6,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 10,
+       "color": "blue",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      10
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 1,
+     "revenue_so_far": 33
+    },
+    {
+     "event": "hour",
+     "day": 0,
+     "hour": 7,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 11,
+       "color": "red",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      11
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 0,
+     "revenue_so_far": 36
+    },
+    {
+     "event": "close",
+     "day": 0,
+     "left": [],
+     "discarded": 0,
+     "revenue": 36
+    },
+    {
+     "event": "open",
+     "day": 1,
+     "morning_price": 3,
+     "fell_yesterday": false,
+     "loaves": 12
+    },
+    {
+     "event": "hour",
+     "day": 1,
+     "hour": 0,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 0,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 1,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 2,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 3,
+       "color": "blue",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 8,
+     "revenue_so_far": 12
+    },
+    {
+     "event": "hour",
+     "day": 1,
+     "hour": 1,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 4,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 5,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 6,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 7,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 8,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 9,
+       "color": "red",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 2,
+     "revenue_so_far": 30
+    },
+    {
+     "event": "hour",
+     "day": 1,
+     "hour": 2,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 10,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 11,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 12,
+       "color": "blue",
+       "urgent": false
+      },
+      {
+       "id": 13,
+       "color": "blue",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      10,
+      11
+     ],
+     "waited": [],
+     "left": [
+      {
+       "id": 12,
+       "reason": "sold_out"
+      },
+      {
+       "id": 13,
+       "reason": "sold_out"
+      }
+     ],
+     "waiting_now": [],
+     "loaves": 0,
+     "revenue_so_far": 36
+    },
+    {
+     "event": "hour",
+     "day": 1,
+     "hour": 3,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [],
+     "bought": [],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 0,
+     "revenue_so_far": 36
+    },
+    {
+     "event": "hour",
+     "day": 1,
+     "hour": 4,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [],
+     "bought": [],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 0,
+     "revenue_so_far": 36
+    },
+    {
+     "event": "hour",
+     "day": 1,
+     "hour": 5,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [],
+     "bought": [],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 0,
+     "revenue_so_far": 36
+    },
+    {
+     "event": "hour",
+     "day": 1,
+     "hour": 6,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 14,
+       "color": "red",
+       "urgent": true
+      }
+     ],
+     "bought": [],
+     "waited": [],
+     "left": [
+      {
+       "id": 14,
+       "reason": "sold_out"
+      }
+     ],
+     "waiting_now": [],
+     "loaves": 0,
+     "revenue_so_far": 36
+    },
+    {
+     "event": "hour",
+     "day": 1,
+     "hour": 7,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 15,
+       "color": "blue",
+       "urgent": false
+      }
+     ],
+     "bought": [],
+     "waited": [],
+     "left": [
+      {
+       "id": 15,
+       "reason": "sold_out"
+      }
+     ],
+     "waiting_now": [],
+     "loaves": 0,
+     "revenue_so_far": 36
+    },
+    {
+     "event": "close",
+     "day": 1,
+     "left": [],
+     "discarded": 0,
+     "revenue": 36
+    },
+    {
+     "event": "open",
+     "day": 2,
+     "morning_price": 3,
+     "fell_yesterday": false,
+     "loaves": 12
+    },
+    {
+     "event": "hour",
+     "day": 2,
+     "hour": 0,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 0,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 1,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 2,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 3,
+       "color": "blue",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 8,
+     "revenue_so_far": 12
+    },
+    {
+     "event": "hour",
+     "day": 2,
+     "hour": 1,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 4,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 5,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 6,
+       "color": "blue",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      4,
+      5,
+      6
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 5,
+     "revenue_so_far": 21
+    },
+    {
+     "event": "hour",
+     "day": 2,
+     "hour": 2,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 7,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 8,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 9,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 10,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 11,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 12,
+       "color": "blue",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      7,
+      8,
+      9,
+      10,
+      11
+     ],
+     "waited": [],
+     "left": [
+      {
+       "id": 12,
+       "reason": "sold_out"
+      }
+     ],
+     "waiting_now": [],
+     "loaves": 0,
+     "revenue_so_far": 36
+    },
+    {
+     "event": "hour",
+     "day": 2,
+     "hour": 3,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 13,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 14,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 15,
+       "color": "blue",
+       "urgent": false
+      }
+     ],
+     "bought": [],
+     "waited": [],
+     "left": [
+      {
+       "id": 13,
+       "reason": "sold_out"
+      },
+      {
+       "id": 14,
+       "reason": "sold_out"
+      },
+      {
+       "id": 15,
+       "reason": "sold_out"
+      }
+     ],
+     "waiting_now": [],
+     "loaves": 0,
+     "revenue_so_far": 36
+    },
+    {
+     "event": "hour",
+     "day": 2,
+     "hour": 4,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [],
+     "bought": [],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 0,
+     "revenue_so_far": 36
+    },
+    {
+     "event": "hour",
+     "day": 2,
+     "hour": 5,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [],
+     "bought": [],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 0,
+     "revenue_so_far": 36
+    },
+    {
+     "event": "hour",
+     "day": 2,
+     "hour": 6,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [],
+     "bought": [],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 0,
+     "revenue_so_far": 36
+    },
+    {
+     "event": "hour",
+     "day": 2,
+     "hour": 7,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [],
+     "bought": [],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 0,
+     "revenue_so_far": 36
+    },
+    {
+     "event": "close",
+     "day": 2,
+     "left": [],
+     "discarded": 0,
+     "revenue": 36
+    },
+    {
+     "event": "open",
+     "day": 3,
+     "morning_price": 3,
+     "fell_yesterday": false,
+     "loaves": 12
+    },
+    {
+     "event": "hour",
+     "day": 3,
+     "hour": 0,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 0,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 1,
+       "color": "red",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      0,
+      1
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 10,
+     "revenue_so_far": 6
+    },
+    {
+     "event": "hour",
+     "day": 3,
+     "hour": 1,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 2,
+       "color": "blue",
+       "urgent": false
+      },
+      {
+       "id": 3,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 4,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 5,
+       "color": "blue",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      2,
+      3,
+      4,
+      5
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 6,
+     "revenue_so_far": 18
+    },
+    {
+     "event": "hour",
+     "day": 3,
+     "hour": 2,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 6,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 7,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 8,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 9,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 10,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 11,
+       "color": "red",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 0,
+     "revenue_so_far": 36
+    },
+    {
+     "event": "hour",
+     "day": 3,
+     "hour": 3,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 12,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 13,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 14,
+       "color": "red",
+       "urgent": true
+      }
+     ],
+     "bought": [],
+     "waited": [],
+     "left": [
+      {
+       "id": 12,
+       "reason": "sold_out"
+      },
+      {
+       "id": 13,
+       "reason": "sold_out"
+      },
+      {
+       "id": 14,
+       "reason": "sold_out"
+      }
+     ],
+     "waiting_now": [],
+     "loaves": 0,
+     "revenue_so_far": 36
+    },
+    {
+     "event": "hour",
+     "day": 3,
+     "hour": 4,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 15,
+       "color": "red",
+       "urgent": false
+      }
+     ],
+     "bought": [],
+     "waited": [],
+     "left": [
+      {
+       "id": 15,
+       "reason": "sold_out"
+      }
+     ],
+     "waiting_now": [],
+     "loaves": 0,
+     "revenue_so_far": 36
+    },
+    {
+     "event": "hour",
+     "day": 3,
+     "hour": 5,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 16,
+       "color": "blue",
+       "urgent": true
+      }
+     ],
+     "bought": [],
+     "waited": [],
+     "left": [
+      {
+       "id": 16,
+       "reason": "sold_out"
+      }
+     ],
+     "waiting_now": [],
+     "loaves": 0,
+     "revenue_so_far": 36
+    },
+    {
+     "event": "hour",
+     "day": 3,
+     "hour": 6,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [],
+     "bought": [],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 0,
+     "revenue_so_far": 36
+    },
+    {
+     "event": "hour",
+     "day": 3,
+     "hour": 7,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 17,
+       "color": "blue",
+       "urgent": false
+      },
+      {
+       "id": 18,
+       "color": "blue",
+       "urgent": true
+      }
+     ],
+     "bought": [],
+     "waited": [],
+     "left": [
+      {
+       "id": 17,
+       "reason": "sold_out"
+      },
+      {
+       "id": 18,
+       "reason": "sold_out"
+      }
+     ],
+     "waiting_now": [],
+     "loaves": 0,
+     "revenue_so_far": 36
+    },
+    {
+     "event": "close",
+     "day": 3,
+     "left": [],
+     "discarded": 0,
+     "revenue": 36
+    },
+    {
+     "event": "open",
+     "day": 4,
+     "morning_price": 3,
+     "fell_yesterday": false,
+     "loaves": 12
+    },
+    {
+     "event": "hour",
+     "day": 4,
+     "hour": 0,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 0,
+       "color": "blue",
+       "urgent": false
+      },
+      {
+       "id": 1,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 2,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 3,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 4,
+       "color": "blue",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 7,
+     "revenue_so_far": 15
+    },
+    {
+     "event": "hour",
+     "day": 4,
+     "hour": 1,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 5,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 6,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 7,
+       "color": "red",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      5,
+      6,
+      7
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 4,
+     "revenue_so_far": 24
+    },
+    {
+     "event": "hour",
+     "day": 4,
+     "hour": 2,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 8,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 9,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 10,
+       "color": "red",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      8,
+      9,
+      10
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 1,
+     "revenue_so_far": 33
+    },
+    {
+     "event": "hour",
+     "day": 4,
+     "hour": 3,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 11,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 12,
+       "color": "blue",
+       "urgent": false
+      },
+      {
+       "id": 13,
+       "color": "blue",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      11
+     ],
+     "waited": [],
+     "left": [
+      {
+       "id": 12,
+       "reason": "sold_out"
+      },
+      {
+       "id": 13,
+       "reason": "sold_out"
+      }
+     ],
+     "waiting_now": [],
+     "loaves": 0,
+     "revenue_so_far": 36
+    },
+    {
+     "event": "hour",
+     "day": 4,
+     "hour": 4,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 14,
+       "color": "red",
+       "urgent": true
+      }
+     ],
+     "bought": [],
+     "waited": [],
+     "left": [
+      {
+       "id": 14,
+       "reason": "sold_out"
+      }
+     ],
+     "waiting_now": [],
+     "loaves": 0,
+     "revenue_so_far": 36
+    },
+    {
+     "event": "hour",
+     "day": 4,
+     "hour": 5,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [],
+     "bought": [],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 0,
+     "revenue_so_far": 36
+    },
+    {
+     "event": "hour",
+     "day": 4,
+     "hour": 6,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 15,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 16,
+       "color": "red",
+       "urgent": true
+      }
+     ],
+     "bought": [],
+     "waited": [],
+     "left": [
+      {
+       "id": 15,
+       "reason": "sold_out"
+      },
+      {
+       "id": 16,
+       "reason": "sold_out"
+      }
+     ],
+     "waiting_now": [],
+     "loaves": 0,
+     "revenue_so_far": 36
+    },
+    {
+     "event": "hour",
+     "day": 4,
+     "hour": 7,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 17,
+       "color": "red",
+       "urgent": true
+      }
+     ],
+     "bought": [],
+     "waited": [],
+     "left": [
+      {
+       "id": 17,
+       "reason": "sold_out"
+      }
+     ],
+     "waiting_now": [],
+     "loaves": 0,
+     "revenue_so_far": 36
+    },
+    {
+     "event": "close",
+     "day": 4,
+     "left": [],
+     "discarded": 0,
+     "revenue": 36
+    },
+    {
+     "event": "open",
+     "day": 5,
+     "morning_price": 3,
+     "fell_yesterday": false,
+     "loaves": 12
+    },
+    {
+     "event": "hour",
+     "day": 5,
+     "hour": 0,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 0,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 1,
+       "color": "red",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      0,
+      1
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 10,
+     "revenue_so_far": 6
+    },
+    {
+     "event": "hour",
+     "day": 5,
+     "hour": 1,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 2,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 3,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 4,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 5,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 6,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 7,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 8,
+       "color": "blue",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 3,
+     "revenue_so_far": 27
+    },
+    {
+     "event": "hour",
+     "day": 5,
+     "hour": 2,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 9,
+       "color": "blue",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      9
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 2,
+     "revenue_so_far": 30
+    },
+    {
+     "event": "hour",
+     "day": 5,
+     "hour": 3,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 10,
+       "color": "red",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      10
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 1,
+     "revenue_so_far": 33
+    },
+    {
+     "event": "hour",
+     "day": 5,
+     "hour": 4,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 11,
+       "color": "red",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      11
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 0,
+     "revenue_so_far": 36
+    },
+    {
+     "event": "hour",
+     "day": 5,
+     "hour": 5,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 12,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 13,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 14,
+       "color": "blue",
+       "urgent": true
+      }
+     ],
+     "bought": [],
+     "waited": [],
+     "left": [
+      {
+       "id": 12,
+       "reason": "sold_out"
+      },
+      {
+       "id": 13,
+       "reason": "sold_out"
+      },
+      {
+       "id": 14,
+       "reason": "sold_out"
+      }
+     ],
+     "waiting_now": [],
+     "loaves": 0,
+     "revenue_so_far": 36
+    },
+    {
+     "event": "hour",
+     "day": 5,
+     "hour": 6,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [],
+     "bought": [],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 0,
+     "revenue_so_far": 36
+    },
+    {
+     "event": "hour",
+     "day": 5,
+     "hour": 7,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 15,
+       "color": "red",
+       "urgent": true
+      }
+     ],
+     "bought": [],
+     "waited": [],
+     "left": [
+      {
+       "id": 15,
+       "reason": "sold_out"
+      }
+     ],
+     "waiting_now": [],
+     "loaves": 0,
+     "revenue_so_far": 36
+    },
+    {
+     "event": "close",
+     "day": 5,
+     "left": [],
+     "discarded": 0,
+     "revenue": 36
+    },
+    {
+     "event": "open",
+     "day": 6,
+     "morning_price": 3,
+     "fell_yesterday": false,
+     "loaves": 12
+    },
+    {
+     "event": "hour",
+     "day": 6,
+     "hour": 0,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 0,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 1,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 2,
+       "color": "red",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      0,
+      1,
+      2
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 9,
+     "revenue_so_far": 9
+    },
+    {
+     "event": "hour",
+     "day": 6,
+     "hour": 1,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 3,
+       "color": "blue",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      3
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 8,
+     "revenue_so_far": 12
+    },
+    {
+     "event": "hour",
+     "day": 6,
+     "hour": 2,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 4,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 5,
+       "color": "blue",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      4,
+      5
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 6,
+     "revenue_so_far": 18
+    },
+    {
+     "event": "hour",
+     "day": 6,
+     "hour": 3,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 6,
+       "color": "red",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      6
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 5,
+     "revenue_so_far": 21
+    },
+    {
+     "event": "hour",
+     "day": 6,
+     "hour": 4,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 7,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 8,
+       "color": "red",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      7,
+      8
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 3,
+     "revenue_so_far": 27
+    },
+    {
+     "event": "hour",
+     "day": 6,
+     "hour": 5,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 9,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 10,
+       "color": "blue",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      9,
+      10
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 1,
+     "revenue_so_far": 33
+    },
+    {
+     "event": "hour",
+     "day": 6,
+     "hour": 6,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [],
+     "bought": [],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 1,
+     "revenue_so_far": 33
+    },
+    {
+     "event": "hour",
+     "day": 6,
+     "hour": 7,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 11,
+       "color": "red",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      11
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 0,
+     "revenue_so_far": 36
+    },
+    {
+     "event": "close",
+     "day": 6,
+     "left": [],
+     "discarded": 0,
+     "revenue": 36
+    }
+   ]
+  },
+  "drop_at_noon": {
+   "week_revenue": 257,
+   "day_revenues": [
+    29,
+    39,
+    40,
+    39,
+    38,
+    37,
+    35
+   ],
+   "price_drops": 7,
+   "drops_followed_by_waiter_buying": 5,
+   "trace": [
+    {
+     "event": "open",
+     "day": 0,
+     "morning_price": 4,
+     "fell_yesterday": false,
+     "loaves": 12
+    },
+    {
+     "event": "hour",
+     "day": 0,
+     "hour": 0,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 0,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 1,
+       "color": "blue",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      0
+     ],
+     "waited": [],
+     "left": [
+      {
+       "id": 1,
+       "reason": "urgent"
+      }
+     ],
+     "waiting_now": [],
+     "loaves": 11,
+     "revenue_so_far": 4
+    },
+    {
+     "event": "hour",
+     "day": 0,
+     "hour": 1,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 2,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 3,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 4,
+       "color": "red",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      2,
+      4
+     ],
+     "waited": [],
+     "left": [
+      {
+       "id": 3,
+       "reason": "urgent"
+      }
+     ],
+     "waiting_now": [],
+     "loaves": 9,
+     "revenue_so_far": 12
+    },
+    {
+     "event": "hour",
+     "day": 0,
+     "hour": 2,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 5,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 6,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 7,
+       "color": "blue",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      6
+     ],
+     "waited": [],
+     "left": [
+      {
+       "id": 5,
+       "reason": "urgent"
+      },
+      {
+       "id": 7,
+       "reason": "urgent"
+      }
+     ],
+     "waiting_now": [],
+     "loaves": 8,
+     "revenue_so_far": 16
+    },
+    {
+     "event": "hour",
+     "day": 0,
+     "hour": 3,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 8,
+       "color": "red",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      8
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 7,
+     "revenue_so_far": 20
+    },
+    {
+     "event": "hour",
+     "day": 0,
+     "hour": 4,
+     "price": 3,
+     "changed": true,
+     "old_price": 4,
+     "arrivals": [],
+     "bought": [],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 7,
+     "revenue_so_far": 20
+    },
+    {
+     "event": "hour",
+     "day": 0,
+     "hour": 5,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 9,
+       "color": "red",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      9
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 6,
+     "revenue_so_far": 23
+    },
+    {
+     "event": "hour",
+     "day": 0,
+     "hour": 6,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 10,
+       "color": "blue",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      10
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 5,
+     "revenue_so_far": 26
+    },
+    {
+     "event": "hour",
+     "day": 0,
+     "hour": 7,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 11,
+       "color": "red",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      11
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 4,
+     "revenue_so_far": 29
+    },
+    {
+     "event": "close",
+     "day": 0,
+     "left": [],
+     "discarded": 4,
+     "revenue": 29
+    },
+    {
+     "event": "open",
+     "day": 1,
+     "morning_price": 4,
+     "fell_yesterday": true,
+     "loaves": 12
+    },
+    {
+     "event": "hour",
+     "day": 1,
+     "hour": 0,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 0,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 1,
+       "color": "red",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      0,
+      1
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 10,
+     "revenue_so_far": 8
+    },
+    {
+     "event": "hour",
+     "day": 1,
+     "hour": 1,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 2,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 3,
+       "color": "blue",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      2
+     ],
+     "waited": [
+      3
+     ],
+     "left": [],
+     "waiting_now": [
+      3
+     ],
+     "loaves": 9,
+     "revenue_so_far": 12
+    },
+    {
+     "event": "hour",
+     "day": 1,
+     "hour": 2,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [],
+     "bought": [],
+     "waited": [],
+     "left": [],
+     "waiting_now": [
+      3
+     ],
+     "loaves": 9,
+     "revenue_so_far": 12
+    },
+    {
+     "event": "hour",
+     "day": 1,
+     "hour": 3,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [],
+     "bought": [],
+     "waited": [],
+     "left": [],
+     "waiting_now": [
+      3
+     ],
+     "loaves": 9,
+     "revenue_so_far": 12
+    },
+    {
+     "event": "hour",
+     "day": 1,
+     "hour": 4,
+     "price": 3,
+     "changed": true,
+     "old_price": 4,
+     "arrivals": [
+      {
+       "id": 4,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 5,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 6,
+       "color": "blue",
+       "urgent": false
+      },
+      {
+       "id": 7,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 8,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 9,
+       "color": "red",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 2,
+     "revenue_so_far": 33
+    },
+    {
+     "event": "hour",
+     "day": 1,
+     "hour": 5,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 10,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 11,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 12,
+       "color": "blue",
+       "urgent": false
+      },
+      {
+       "id": 13,
+       "color": "blue",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      10,
+      11
+     ],
+     "waited": [],
+     "left": [
+      {
+       "id": 12,
+       "reason": "sold_out"
+      },
+      {
+       "id": 13,
+       "reason": "sold_out"
+      }
+     ],
+     "waiting_now": [],
+     "loaves": 0,
+     "revenue_so_far": 39
+    },
+    {
+     "event": "hour",
+     "day": 1,
+     "hour": 6,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [],
+     "bought": [],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 0,
+     "revenue_so_far": 39
+    },
+    {
+     "event": "hour",
+     "day": 1,
+     "hour": 7,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 14,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 15,
+       "color": "blue",
+       "urgent": false
+      }
+     ],
+     "bought": [],
+     "waited": [],
+     "left": [
+      {
+       "id": 14,
+       "reason": "sold_out"
+      },
+      {
+       "id": 15,
+       "reason": "sold_out"
+      }
+     ],
+     "waiting_now": [],
+     "loaves": 0,
+     "revenue_so_far": 39
+    },
+    {
+     "event": "close",
+     "day": 1,
+     "left": [],
+     "discarded": 0,
+     "revenue": 39
+    },
+    {
+     "event": "open",
+     "day": 2,
+     "morning_price": 4,
+     "fell_yesterday": true,
+     "loaves": 12
+    },
+    {
+     "event": "hour",
+     "day": 2,
+     "hour": 0,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [],
+     "bought": [],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 12,
+     "revenue_so_far": 0
+    },
+    {
+     "event": "hour",
+     "day": 2,
+     "hour": 1,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 0,
+       "color": "blue",
+       "urgent": false
+      }
+     ],
+     "bought": [],
+     "waited": [
+      0
+     ],
+     "left": [],
+     "waiting_now": [
+      0
+     ],
+     "loaves": 12,
+     "revenue_so_far": 0
+    },
+    {
+     "event": "hour",
+     "day": 2,
+     "hour": 2,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 1,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 2,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 3,
+       "color": "red",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      1,
+      2,
+      3
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [
+      0
+     ],
+     "loaves": 9,
+     "revenue_so_far": 12
+    },
+    {
+     "event": "hour",
+     "day": 2,
+     "hour": 3,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 4,
+       "color": "red",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      4
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [
+      0
+     ],
+     "loaves": 8,
+     "revenue_so_far": 16
+    },
+    {
+     "event": "hour",
+     "day": 2,
+     "hour": 4,
+     "price": 3,
+     "changed": true,
+     "old_price": 4,
+     "arrivals": [
+      {
+       "id": 5,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 6,
+       "color": "blue",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      0,
+      5,
+      6
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 5,
+     "revenue_so_far": 25
+    },
+    {
+     "event": "hour",
+     "day": 2,
+     "hour": 5,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 7,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 8,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 9,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 10,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 11,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 12,
+       "color": "blue",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      7,
+      8,
+      9,
+      10,
+      11
+     ],
+     "waited": [],
+     "left": [
+      {
+       "id": 12,
+       "reason": "sold_out"
+      }
+     ],
+     "waiting_now": [],
+     "loaves": 0,
+     "revenue_so_far": 40
+    },
+    {
+     "event": "hour",
+     "day": 2,
+     "hour": 6,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 13,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 14,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 15,
+       "color": "blue",
+       "urgent": false
+      }
+     ],
+     "bought": [],
+     "waited": [],
+     "left": [
+      {
+       "id": 13,
+       "reason": "sold_out"
+      },
+      {
+       "id": 14,
+       "reason": "sold_out"
+      },
+      {
+       "id": 15,
+       "reason": "sold_out"
+      }
+     ],
+     "waiting_now": [],
+     "loaves": 0,
+     "revenue_so_far": 40
+    },
+    {
+     "event": "hour",
+     "day": 2,
+     "hour": 7,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [],
+     "bought": [],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 0,
+     "revenue_so_far": 40
+    },
+    {
+     "event": "close",
+     "day": 2,
+     "left": [],
+     "discarded": 0,
+     "revenue": 40
+    },
+    {
+     "event": "open",
+     "day": 3,
+     "morning_price": 4,
+     "fell_yesterday": true,
+     "loaves": 12
+    },
+    {
+     "event": "hour",
+     "day": 3,
+     "hour": 0,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 0,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 1,
+       "color": "red",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      0,
+      1
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 10,
+     "revenue_so_far": 8
+    },
+    {
+     "event": "hour",
+     "day": 3,
+     "hour": 1,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [],
+     "bought": [],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 10,
+     "revenue_so_far": 8
+    },
+    {
+     "event": "hour",
+     "day": 3,
+     "hour": 2,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [],
+     "bought": [],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 10,
+     "revenue_so_far": 8
+    },
+    {
+     "event": "hour",
+     "day": 3,
+     "hour": 3,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 2,
+       "color": "blue",
+       "urgent": false
+      },
+      {
+       "id": 3,
+       "color": "red",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      3
+     ],
+     "waited": [
+      2
+     ],
+     "left": [],
+     "waiting_now": [
+      2
+     ],
+     "loaves": 9,
+     "revenue_so_far": 12
+    },
+    {
+     "event": "hour",
+     "day": 3,
+     "hour": 4,
+     "price": 3,
+     "changed": true,
+     "old_price": 4,
+     "arrivals": [
+      {
+       "id": 4,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 5,
+       "color": "blue",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      2,
+      4,
+      5
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 6,
+     "revenue_so_far": 21
+    },
+    {
+     "event": "hour",
+     "day": 3,
+     "hour": 5,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 6,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 7,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 8,
+       "color": "blue",
+       "urgent": false
+      },
+      {
+       "id": 9,
+       "color": "blue",
+       "urgent": false
+      },
+      {
+       "id": 10,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 11,
+       "color": "red",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 0,
+     "revenue_so_far": 39
+    },
+    {
+     "event": "hour",
+     "day": 3,
+     "hour": 6,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 12,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 13,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 14,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 15,
+       "color": "red",
+       "urgent": false
+      }
+     ],
+     "bought": [],
+     "waited": [],
+     "left": [
+      {
+       "id": 12,
+       "reason": "sold_out"
+      },
+      {
+       "id": 13,
+       "reason": "sold_out"
+      },
+      {
+       "id": 14,
+       "reason": "sold_out"
+      },
+      {
+       "id": 15,
+       "reason": "sold_out"
+      }
+     ],
+     "waiting_now": [],
+     "loaves": 0,
+     "revenue_so_far": 39
+    },
+    {
+     "event": "hour",
+     "day": 3,
+     "hour": 7,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 16,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 17,
+       "color": "blue",
+       "urgent": false
+      },
+      {
+       "id": 18,
+       "color": "blue",
+       "urgent": true
+      }
+     ],
+     "bought": [],
+     "waited": [],
+     "left": [
+      {
+       "id": 16,
+       "reason": "sold_out"
+      },
+      {
+       "id": 17,
+       "reason": "sold_out"
+      },
+      {
+       "id": 18,
+       "reason": "sold_out"
+      }
+     ],
+     "waiting_now": [],
+     "loaves": 0,
+     "revenue_so_far": 39
+    },
+    {
+     "event": "close",
+     "day": 3,
+     "left": [],
+     "discarded": 0,
+     "revenue": 39
+    },
+    {
+     "event": "open",
+     "day": 4,
+     "morning_price": 4,
+     "fell_yesterday": true,
+     "loaves": 12
+    },
+    {
+     "event": "hour",
+     "day": 4,
+     "hour": 0,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [],
+     "bought": [],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 12,
+     "revenue_so_far": 0
+    },
+    {
+     "event": "hour",
+     "day": 4,
+     "hour": 1,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 0,
+       "color": "blue",
+       "urgent": false
+      },
+      {
+       "id": 1,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 2,
+       "color": "blue",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      1
+     ],
+     "waited": [
+      0,
+      2
+     ],
+     "left": [],
+     "waiting_now": [
+      0,
+      2
+     ],
+     "loaves": 11,
+     "revenue_so_far": 4
+    },
+    {
+     "event": "hour",
+     "day": 4,
+     "hour": 2,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 3,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 4,
+       "color": "blue",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      3
+     ],
+     "waited": [
+      4
+     ],
+     "left": [],
+     "waiting_now": [
+      0,
+      2,
+      4
+     ],
+     "loaves": 10,
+     "revenue_so_far": 8
+    },
+    {
+     "event": "hour",
+     "day": 4,
+     "hour": 3,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [],
+     "bought": [],
+     "waited": [],
+     "left": [],
+     "waiting_now": [
+      0,
+      2,
+      4
+     ],
+     "loaves": 10,
+     "revenue_so_far": 8
+    },
+    {
+     "event": "hour",
+     "day": 4,
+     "hour": 4,
+     "price": 3,
+     "changed": true,
+     "old_price": 4,
+     "arrivals": [
+      {
+       "id": 5,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 6,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 7,
+       "color": "red",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      7
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 4,
+     "revenue_so_far": 26
+    },
+    {
+     "event": "hour",
+     "day": 4,
+     "hour": 5,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 8,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 9,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 10,
+       "color": "red",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      8,
+      9,
+      10
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 1,
+     "revenue_so_far": 35
+    },
+    {
+     "event": "hour",
+     "day": 4,
+     "hour": 6,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 11,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 12,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 13,
+       "color": "blue",
+       "urgent": false
+      },
+      {
+       "id": 14,
+       "color": "blue",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      11
+     ],
+     "waited": [],
+     "left": [
+      {
+       "id": 12,
+       "reason": "sold_out"
+      },
+      {
+       "id": 13,
+       "reason": "sold_out"
+      },
+      {
+       "id": 14,
+       "reason": "sold_out"
+      }
+     ],
+     "waiting_now": [],
+     "loaves": 0,
+     "revenue_so_far": 38
+    },
+    {
+     "event": "hour",
+     "day": 4,
+     "hour": 7,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 15,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 16,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 17,
+       "color": "red",
+       "urgent": true
+      }
+     ],
+     "bought": [],
+     "waited": [],
+     "left": [
+      {
+       "id": 15,
+       "reason": "sold_out"
+      },
+      {
+       "id": 16,
+       "reason": "sold_out"
+      },
+      {
+       "id": 17,
+       "reason": "sold_out"
+      }
+     ],
+     "waiting_now": [],
+     "loaves": 0,
+     "revenue_so_far": 38
+    },
+    {
+     "event": "close",
+     "day": 4,
+     "left": [],
+     "discarded": 0,
+     "revenue": 38
+    },
+    {
+     "event": "open",
+     "day": 5,
+     "morning_price": 4,
+     "fell_yesterday": true,
+     "loaves": 12
+    },
+    {
+     "event": "hour",
+     "day": 5,
+     "hour": 0,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 0,
+       "color": "red",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      0
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 11,
+     "revenue_so_far": 4
+    },
+    {
+     "event": "hour",
+     "day": 5,
+     "hour": 1,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 1,
+       "color": "blue",
+       "urgent": false
+      }
+     ],
+     "bought": [],
+     "waited": [
+      1
+     ],
+     "left": [],
+     "waiting_now": [
+      1
+     ],
+     "loaves": 11,
+     "revenue_so_far": 4
+    },
+    {
+     "event": "hour",
+     "day": 5,
+     "hour": 2,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [],
+     "bought": [],
+     "waited": [],
+     "left": [],
+     "waiting_now": [
+      1
+     ],
+     "loaves": 11,
+     "revenue_so_far": 4
+    },
+    {
+     "event": "hour",
+     "day": 5,
+     "hour": 3,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 2,
+       "color": "blue",
+       "urgent": true
+      }
+     ],
+     "bought": [],
+     "waited": [],
+     "left": [
+      {
+       "id": 2,
+       "reason": "urgent"
+      }
+     ],
+     "waiting_now": [
+      1
+     ],
+     "loaves": 11,
+     "revenue_so_far": 4
+    },
+    {
+     "event": "hour",
+     "day": 5,
+     "hour": 4,
+     "price": 3,
+     "changed": true,
+     "old_price": 4,
+     "arrivals": [
+      {
+       "id": 3,
+       "color": "blue",
+       "urgent": false
+      },
+      {
+       "id": 4,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 5,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 6,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 7,
+       "color": "blue",
+       "urgent": false
+      },
+      {
+       "id": 8,
+       "color": "red",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 4,
+     "revenue_so_far": 25
+    },
+    {
+     "event": "hour",
+     "day": 5,
+     "hour": 5,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 9,
+       "color": "blue",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      9
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 3,
+     "revenue_so_far": 28
+    },
+    {
+     "event": "hour",
+     "day": 5,
+     "hour": 6,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 10,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 11,
+       "color": "red",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      10,
+      11
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 1,
+     "revenue_so_far": 34
+    },
+    {
+     "event": "hour",
+     "day": 5,
+     "hour": 7,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 12,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 13,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 14,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 15,
+       "color": "blue",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      12
+     ],
+     "waited": [],
+     "left": [
+      {
+       "id": 13,
+       "reason": "sold_out"
+      },
+      {
+       "id": 14,
+       "reason": "sold_out"
+      },
+      {
+       "id": 15,
+       "reason": "sold_out"
+      }
+     ],
+     "waiting_now": [],
+     "loaves": 0,
+     "revenue_so_far": 37
+    },
+    {
+     "event": "close",
+     "day": 5,
+     "left": [],
+     "discarded": 0,
+     "revenue": 37
+    },
+    {
+     "event": "open",
+     "day": 6,
+     "morning_price": 4,
+     "fell_yesterday": true,
+     "loaves": 12
+    },
+    {
+     "event": "hour",
+     "day": 6,
+     "hour": 0,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 0,
+       "color": "red",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      0
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 11,
+     "revenue_so_far": 4
+    },
+    {
+     "event": "hour",
+     "day": 6,
+     "hour": 1,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [],
+     "bought": [],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 11,
+     "revenue_so_far": 4
+    },
+    {
+     "event": "hour",
+     "day": 6,
+     "hour": 2,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 1,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 2,
+       "color": "blue",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      1
+     ],
+     "waited": [],
+     "left": [
+      {
+       "id": 2,
+       "reason": "urgent"
+      }
+     ],
+     "waiting_now": [],
+     "loaves": 10,
+     "revenue_so_far": 8
+    },
+    {
+     "event": "hour",
+     "day": 6,
+     "hour": 3,
+     "price": 4,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [],
+     "bought": [],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 10,
+     "revenue_so_far": 8
+    },
+    {
+     "event": "hour",
+     "day": 6,
+     "hour": 4,
+     "price": 3,
+     "changed": true,
+     "old_price": 4,
+     "arrivals": [
+      {
+       "id": 3,
+       "color": "blue",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      3
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 9,
+     "revenue_so_far": 11
+    },
+    {
+     "event": "hour",
+     "day": 6,
+     "hour": 5,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 4,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 5,
+       "color": "blue",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      4,
+      5
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 7,
+     "revenue_so_far": 17
+    },
+    {
+     "event": "hour",
+     "day": 6,
+     "hour": 6,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 6,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 7,
+       "color": "blue",
+       "urgent": false
+      },
+      {
+       "id": 8,
+       "color": "red",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      6,
+      7,
+      8
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 4,
+     "revenue_so_far": 26
+    },
+    {
+     "event": "hour",
+     "day": 6,
+     "hour": 7,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 9,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 10,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 11,
+       "color": "blue",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      9,
+      10,
+      11
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 1,
+     "revenue_so_far": 35
+    },
+    {
+     "event": "close",
+     "day": 6,
+     "left": [],
+     "discarded": 1,
+     "revenue": 35
+    }
+   ]
+  },
+  "learned": {
+   "week_revenue": 307,
+   "day_revenues": [
+    31,
+    40,
+    51,
+    45,
+    54,
+    50,
+    36
+   ],
+   "price_drops": 5,
+   "drops_followed_by_waiter_buying": 4,
+   "trace": [
+    {
+     "event": "open",
+     "day": 0,
+     "morning_price": 5,
+     "fell_yesterday": false,
+     "loaves": 12
+    },
+    {
+     "event": "hour",
+     "day": 0,
+     "hour": 0,
+     "price": 5,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 0,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 1,
+       "color": "blue",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      0
+     ],
+     "waited": [],
+     "left": [
+      {
+       "id": 1,
+       "reason": "urgent"
+      }
+     ],
+     "waiting_now": [],
+     "loaves": 11,
+     "revenue_so_far": 5
+    },
+    {
+     "event": "hour",
+     "day": 0,
+     "hour": 1,
+     "price": 5,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 2,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 3,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 4,
+       "color": "red",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      2,
+      4
+     ],
+     "waited": [],
+     "left": [
+      {
+       "id": 3,
+       "reason": "urgent"
+      }
+     ],
+     "waiting_now": [],
+     "loaves": 9,
+     "revenue_so_far": 15
+    },
+    {
+     "event": "hour",
+     "day": 0,
+     "hour": 2,
+     "price": 5,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 5,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 6,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 7,
+       "color": "blue",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      6
+     ],
+     "waited": [],
+     "left": [
+      {
+       "id": 5,
+       "reason": "urgent"
+      },
+      {
+       "id": 7,
+       "reason": "urgent"
+      }
+     ],
+     "waiting_now": [],
+     "loaves": 8,
+     "revenue_so_far": 20
+    },
+    {
+     "event": "hour",
+     "day": 0,
+     "hour": 3,
+     "price": 5,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 8,
+       "color": "red",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      8
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 7,
+     "revenue_so_far": 25
+    },
+    {
+     "event": "hour",
+     "day": 0,
+     "hour": 4,
+     "price": 5,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [],
+     "bought": [],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 7,
+     "revenue_so_far": 25
+    },
+    {
+     "event": "hour",
+     "day": 0,
+     "hour": 5,
+     "price": 2,
+     "changed": true,
+     "old_price": 5,
+     "arrivals": [
+      {
+       "id": 9,
+       "color": "red",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      9
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 6,
+     "revenue_so_far": 27
+    },
+    {
+     "event": "hour",
+     "day": 0,
+     "hour": 6,
+     "price": 2,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 10,
+       "color": "blue",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      10
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 5,
+     "revenue_so_far": 29
+    },
+    {
+     "event": "hour",
+     "day": 0,
+     "hour": 7,
+     "price": 2,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 11,
+       "color": "red",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      11
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 4,
+     "revenue_so_far": 31
+    },
+    {
+     "event": "close",
+     "day": 0,
+     "left": [],
+     "discarded": 4,
+     "revenue": 31
+    },
+    {
+     "event": "open",
+     "day": 1,
+     "morning_price": 5,
+     "fell_yesterday": true,
+     "loaves": 12
+    },
+    {
+     "event": "hour",
+     "day": 1,
+     "hour": 0,
+     "price": 5,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 0,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 1,
+       "color": "red",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      0,
+      1
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 10,
+     "revenue_so_far": 10
+    },
+    {
+     "event": "hour",
+     "day": 1,
+     "hour": 1,
+     "price": 5,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 2,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 3,
+       "color": "blue",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      2
+     ],
+     "waited": [
+      3
+     ],
+     "left": [],
+     "waiting_now": [
+      3
+     ],
+     "loaves": 9,
+     "revenue_so_far": 15
+    },
+    {
+     "event": "hour",
+     "day": 1,
+     "hour": 2,
+     "price": 5,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [],
+     "bought": [],
+     "waited": [],
+     "left": [],
+     "waiting_now": [
+      3
+     ],
+     "loaves": 9,
+     "revenue_so_far": 15
+    },
+    {
+     "event": "hour",
+     "day": 1,
+     "hour": 3,
+     "price": 5,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [],
+     "bought": [],
+     "waited": [],
+     "left": [],
+     "waiting_now": [
+      3
+     ],
+     "loaves": 9,
+     "revenue_so_far": 15
+    },
+    {
+     "event": "hour",
+     "day": 1,
+     "hour": 4,
+     "price": 5,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 4,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 5,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 6,
+       "color": "blue",
+       "urgent": false
+      },
+      {
+       "id": 7,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 8,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 9,
+       "color": "red",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      4,
+      5,
+      7,
+      8,
+      9
+     ],
+     "waited": [
+      6
+     ],
+     "left": [],
+     "waiting_now": [
+      3,
+      6
+     ],
+     "loaves": 4,
+     "revenue_so_far": 40
+    },
+    {
+     "event": "hour",
+     "day": 1,
+     "hour": 5,
+     "price": 6,
+     "changed": true,
+     "old_price": 5,
+     "arrivals": [
+      {
+       "id": 10,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 11,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 12,
+       "color": "blue",
+       "urgent": false
+      },
+      {
+       "id": 13,
+       "color": "blue",
+       "urgent": false
+      }
+     ],
+     "bought": [],
+     "waited": [
+      12,
+      13
+     ],
+     "left": [
+      {
+       "id": 3,
+       "reason": "price_rise"
+      },
+      {
+       "id": 6,
+       "reason": "price_rise"
+      },
+      {
+       "id": 10,
+       "reason": "urgent"
+      },
+      {
+       "id": 11,
+       "reason": "urgent"
+      }
+     ],
+     "waiting_now": [
+      12,
+      13
+     ],
+     "loaves": 4,
+     "revenue_so_far": 40
+    },
+    {
+     "event": "hour",
+     "day": 1,
+     "hour": 6,
+     "price": 6,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [],
+     "bought": [],
+     "waited": [],
+     "left": [],
+     "waiting_now": [
+      12,
+      13
+     ],
+     "loaves": 4,
+     "revenue_so_far": 40
+    },
+    {
+     "event": "hour",
+     "day": 1,
+     "hour": 7,
+     "price": 6,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 14,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 15,
+       "color": "blue",
+       "urgent": false
+      }
+     ],
+     "bought": [],
+     "waited": [
+      14,
+      15
+     ],
+     "left": [],
+     "waiting_now": [
+      12,
+      13,
+      14,
+      15
+     ],
+     "loaves": 4,
+     "revenue_so_far": 40
+    },
+    {
+     "event": "close",
+     "day": 1,
+     "left": [
+      {
+       "id": 12,
+       "reason": "closing"
+      },
+      {
+       "id": 13,
+       "reason": "closing"
+      },
+      {
+       "id": 14,
+       "reason": "closing"
+      },
+      {
+       "id": 15,
+       "reason": "closing"
+      }
+     ],
+     "discarded": 4,
+     "revenue": 40
+    },
+    {
+     "event": "open",
+     "day": 2,
+     "morning_price": 5,
+     "fell_yesterday": false,
+     "loaves": 12
+    },
+    {
+     "event": "hour",
+     "day": 2,
+     "hour": 0,
+     "price": 5,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 0,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 1,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 2,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 3,
+       "color": "blue",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      0,
+      1,
+      2
+     ],
+     "waited": [],
+     "left": [
+      {
+       "id": 3,
+       "reason": "urgent"
+      }
+     ],
+     "waiting_now": [],
+     "loaves": 9,
+     "revenue_so_far": 15
+    },
+    {
+     "event": "hour",
+     "day": 2,
+     "hour": 1,
+     "price": 5,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 4,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 5,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 6,
+       "color": "blue",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      4,
+      5
+     ],
+     "waited": [
+      6
+     ],
+     "left": [],
+     "waiting_now": [
+      6
+     ],
+     "loaves": 7,
+     "revenue_so_far": 25
+    },
+    {
+     "event": "hour",
+     "day": 2,
+     "hour": 2,
+     "price": 5,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 7,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 8,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 9,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 10,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 11,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 12,
+       "color": "blue",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      7,
+      8,
+      10
+     ],
+     "waited": [],
+     "left": [
+      {
+       "id": 9,
+       "reason": "urgent"
+      },
+      {
+       "id": 11,
+       "reason": "urgent"
+      },
+      {
+       "id": 12,
+       "reason": "urgent"
+      }
+     ],
+     "waiting_now": [
+      6
+     ],
+     "loaves": 4,
+     "revenue_so_far": 40
+    },
+    {
+     "event": "hour",
+     "day": 2,
+     "hour": 3,
+     "price": 5,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 13,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 14,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 15,
+       "color": "blue",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      14
+     ],
+     "waited": [
+      15
+     ],
+     "left": [
+      {
+       "id": 13,
+       "reason": "urgent"
+      }
+     ],
+     "waiting_now": [
+      6,
+      15
+     ],
+     "loaves": 3,
+     "revenue_so_far": 45
+    },
+    {
+     "event": "hour",
+     "day": 2,
+     "hour": 4,
+     "price": 5,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [],
+     "bought": [],
+     "waited": [],
+     "left": [],
+     "waiting_now": [
+      6,
+      15
+     ],
+     "loaves": 3,
+     "revenue_so_far": 45
+    },
+    {
+     "event": "hour",
+     "day": 2,
+     "hour": 5,
+     "price": 5,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [],
+     "bought": [],
+     "waited": [],
+     "left": [],
+     "waiting_now": [
+      6,
+      15
+     ],
+     "loaves": 3,
+     "revenue_so_far": 45
+    },
+    {
+     "event": "hour",
+     "day": 2,
+     "hour": 6,
+     "price": 3,
+     "changed": true,
+     "old_price": 5,
+     "arrivals": [],
+     "bought": [
+      6,
+      15
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 1,
+     "revenue_so_far": 51
+    },
+    {
+     "event": "hour",
+     "day": 2,
+     "hour": 7,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [],
+     "bought": [],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 1,
+     "revenue_so_far": 51
+    },
+    {
+     "event": "close",
+     "day": 2,
+     "left": [],
+     "discarded": 1,
+     "revenue": 51
+    },
+    {
+     "event": "open",
+     "day": 3,
+     "morning_price": 5,
+     "fell_yesterday": true,
+     "loaves": 12
+    },
+    {
+     "event": "hour",
+     "day": 3,
+     "hour": 0,
+     "price": 5,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 0,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 1,
+       "color": "red",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      0,
+      1
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 10,
+     "revenue_so_far": 10
+    },
+    {
+     "event": "hour",
+     "day": 3,
+     "hour": 1,
+     "price": 5,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [],
+     "bought": [],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 10,
+     "revenue_so_far": 10
+    },
+    {
+     "event": "hour",
+     "day": 3,
+     "hour": 2,
+     "price": 5,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [],
+     "bought": [],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 10,
+     "revenue_so_far": 10
+    },
+    {
+     "event": "hour",
+     "day": 3,
+     "hour": 3,
+     "price": 5,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 2,
+       "color": "blue",
+       "urgent": false
+      },
+      {
+       "id": 3,
+       "color": "red",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      3
+     ],
+     "waited": [
+      2
+     ],
+     "left": [],
+     "waiting_now": [
+      2
+     ],
+     "loaves": 9,
+     "revenue_so_far": 15
+    },
+    {
+     "event": "hour",
+     "day": 3,
+     "hour": 4,
+     "price": 5,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 4,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 5,
+       "color": "blue",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      4
+     ],
+     "waited": [],
+     "left": [
+      {
+       "id": 5,
+       "reason": "urgent"
+      }
+     ],
+     "waiting_now": [
+      2
+     ],
+     "loaves": 8,
+     "revenue_so_far": 20
+    },
+    {
+     "event": "hour",
+     "day": 3,
+     "hour": 5,
+     "price": 5,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 6,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 7,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 8,
+       "color": "blue",
+       "urgent": false
+      },
+      {
+       "id": 9,
+       "color": "blue",
+       "urgent": false
+      },
+      {
+       "id": 10,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 11,
+       "color": "red",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      10,
+      11
+     ],
+     "waited": [
+      8,
+      9
+     ],
+     "left": [
+      {
+       "id": 6,
+       "reason": "urgent"
+      },
+      {
+       "id": 7,
+       "reason": "urgent"
+      }
+     ],
+     "waiting_now": [
+      2,
+      8,
+      9
+     ],
+     "loaves": 6,
+     "revenue_so_far": 30
+    },
+    {
+     "event": "hour",
+     "day": 3,
+     "hour": 6,
+     "price": 5,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 12,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 13,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 14,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 15,
+       "color": "red",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      13,
+      14,
+      15
+     ],
+     "waited": [],
+     "left": [
+      {
+       "id": 12,
+       "reason": "urgent"
+      }
+     ],
+     "waiting_now": [
+      2,
+      8,
+      9
+     ],
+     "loaves": 3,
+     "revenue_so_far": 45
+    },
+    {
+     "event": "hour",
+     "day": 3,
+     "hour": 7,
+     "price": 5,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 16,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 17,
+       "color": "blue",
+       "urgent": false
+      },
+      {
+       "id": 18,
+       "color": "blue",
+       "urgent": true
+      }
+     ],
+     "bought": [],
+     "waited": [
+      17
+     ],
+     "left": [
+      {
+       "id": 16,
+       "reason": "urgent"
+      },
+      {
+       "id": 18,
+       "reason": "urgent"
+      }
+     ],
+     "waiting_now": [
+      2,
+      8,
+      9,
+      17
+     ],
+     "loaves": 3,
+     "revenue_so_far": 45
+    },
+    {
+     "event": "close",
+     "day": 3,
+     "left": [
+      {
+       "id": 2,
+       "reason": "closing"
+      },
+      {
+       "id": 8,
+       "reason": "closing"
+      },
+      {
+       "id": 9,
+       "reason": "closing"
+      },
+      {
+       "id": 17,
+       "reason": "closing"
+      }
+     ],
+     "discarded": 3,
+     "revenue": 45
+    },
+    {
+     "event": "open",
+     "day": 4,
+     "morning_price": 5,
+     "fell_yesterday": false,
+     "loaves": 12
+    },
+    {
+     "event": "hour",
+     "day": 4,
+     "hour": 0,
+     "price": 5,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 0,
+       "color": "blue",
+       "urgent": false
+      },
+      {
+       "id": 1,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 2,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 3,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 4,
+       "color": "blue",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      1,
+      2
+     ],
+     "waited": [
+      0
+     ],
+     "left": [
+      {
+       "id": 3,
+       "reason": "urgent"
+      },
+      {
+       "id": 4,
+       "reason": "urgent"
+      }
+     ],
+     "waiting_now": [
+      0
+     ],
+     "loaves": 10,
+     "revenue_so_far": 10
+    },
+    {
+     "event": "hour",
+     "day": 4,
+     "hour": 1,
+     "price": 5,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 5,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 6,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 7,
+       "color": "red",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      5,
+      7
+     ],
+     "waited": [],
+     "left": [
+      {
+       "id": 6,
+       "reason": "urgent"
+      }
+     ],
+     "waiting_now": [
+      0
+     ],
+     "loaves": 8,
+     "revenue_so_far": 20
+    },
+    {
+     "event": "hour",
+     "day": 4,
+     "hour": 2,
+     "price": 5,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 8,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 9,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 10,
+       "color": "red",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      8,
+      9,
+      10
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [
+      0
+     ],
+     "loaves": 5,
+     "revenue_so_far": 35
+    },
+    {
+     "event": "hour",
+     "day": 4,
+     "hour": 3,
+     "price": 5,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 11,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 12,
+       "color": "blue",
+       "urgent": false
+      },
+      {
+       "id": 13,
+       "color": "blue",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      11
+     ],
+     "waited": [
+      12
+     ],
+     "left": [
+      {
+       "id": 13,
+       "reason": "urgent"
+      }
+     ],
+     "waiting_now": [
+      0,
+      12
+     ],
+     "loaves": 4,
+     "revenue_so_far": 40
+    },
+    {
+     "event": "hour",
+     "day": 4,
+     "hour": 4,
+     "price": 5,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 14,
+       "color": "red",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      14
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [
+      0,
+      12
+     ],
+     "loaves": 3,
+     "revenue_so_far": 45
+    },
+    {
+     "event": "hour",
+     "day": 4,
+     "hour": 5,
+     "price": 5,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [],
+     "bought": [],
+     "waited": [],
+     "left": [],
+     "waiting_now": [
+      0,
+      12
+     ],
+     "loaves": 3,
+     "revenue_so_far": 45
+    },
+    {
+     "event": "hour",
+     "day": 4,
+     "hour": 6,
+     "price": 3,
+     "changed": true,
+     "old_price": 5,
+     "arrivals": [
+      {
+       "id": 15,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 16,
+       "color": "red",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      0,
+      12,
+      15
+     ],
+     "waited": [],
+     "left": [
+      {
+       "id": 16,
+       "reason": "sold_out"
+      }
+     ],
+     "waiting_now": [],
+     "loaves": 0,
+     "revenue_so_far": 54
+    },
+    {
+     "event": "hour",
+     "day": 4,
+     "hour": 7,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 17,
+       "color": "red",
+       "urgent": true
+      }
+     ],
+     "bought": [],
+     "waited": [],
+     "left": [
+      {
+       "id": 17,
+       "reason": "sold_out"
+      }
+     ],
+     "waiting_now": [],
+     "loaves": 0,
+     "revenue_so_far": 54
+    },
+    {
+     "event": "close",
+     "day": 4,
+     "left": [],
+     "discarded": 0,
+     "revenue": 54
+    },
+    {
+     "event": "open",
+     "day": 5,
+     "morning_price": 5,
+     "fell_yesterday": true,
+     "loaves": 12
+    },
+    {
+     "event": "hour",
+     "day": 5,
+     "hour": 0,
+     "price": 5,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 0,
+       "color": "red",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      0
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 11,
+     "revenue_so_far": 5
+    },
+    {
+     "event": "hour",
+     "day": 5,
+     "hour": 1,
+     "price": 5,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 1,
+       "color": "blue",
+       "urgent": false
+      }
+     ],
+     "bought": [],
+     "waited": [
+      1
+     ],
+     "left": [],
+     "waiting_now": [
+      1
+     ],
+     "loaves": 11,
+     "revenue_so_far": 5
+    },
+    {
+     "event": "hour",
+     "day": 5,
+     "hour": 2,
+     "price": 5,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [],
+     "bought": [],
+     "waited": [],
+     "left": [],
+     "waiting_now": [
+      1
+     ],
+     "loaves": 11,
+     "revenue_so_far": 5
+    },
+    {
+     "event": "hour",
+     "day": 5,
+     "hour": 3,
+     "price": 5,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 2,
+       "color": "blue",
+       "urgent": true
+      }
+     ],
+     "bought": [],
+     "waited": [],
+     "left": [
+      {
+       "id": 2,
+       "reason": "urgent"
+      }
+     ],
+     "waiting_now": [
+      1
+     ],
+     "loaves": 11,
+     "revenue_so_far": 5
+    },
+    {
+     "event": "hour",
+     "day": 5,
+     "hour": 4,
+     "price": 5,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 3,
+       "color": "blue",
+       "urgent": false
+      },
+      {
+       "id": 4,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 5,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 6,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 7,
+       "color": "blue",
+       "urgent": false
+      },
+      {
+       "id": 8,
+       "color": "red",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      4,
+      5,
+      6,
+      8
+     ],
+     "waited": [
+      3,
+      7
+     ],
+     "left": [],
+     "waiting_now": [
+      1,
+      3,
+      7
+     ],
+     "loaves": 7,
+     "revenue_so_far": 25
+    },
+    {
+     "event": "hour",
+     "day": 5,
+     "hour": 5,
+     "price": 5,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 9,
+       "color": "blue",
+       "urgent": false
+      }
+     ],
+     "bought": [],
+     "waited": [
+      9
+     ],
+     "left": [],
+     "waiting_now": [
+      1,
+      3,
+      7,
+      9
+     ],
+     "loaves": 7,
+     "revenue_so_far": 25
+    },
+    {
+     "event": "hour",
+     "day": 5,
+     "hour": 6,
+     "price": 5,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 10,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 11,
+       "color": "red",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      10,
+      11
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [
+      1,
+      3,
+      7,
+      9
+     ],
+     "loaves": 5,
+     "revenue_so_far": 35
+    },
+    {
+     "event": "hour",
+     "day": 5,
+     "hour": 7,
+     "price": 3,
+     "changed": true,
+     "old_price": 5,
+     "arrivals": [
+      {
+       "id": 12,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 13,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 14,
+       "color": "blue",
+       "urgent": true
+      },
+      {
+       "id": 15,
+       "color": "blue",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      1,
+      3,
+      7,
+      9,
+      12
+     ],
+     "waited": [],
+     "left": [
+      {
+       "id": 13,
+       "reason": "sold_out"
+      },
+      {
+       "id": 14,
+       "reason": "sold_out"
+      },
+      {
+       "id": 15,
+       "reason": "sold_out"
+      }
+     ],
+     "waiting_now": [],
+     "loaves": 0,
+     "revenue_so_far": 50
+    },
+    {
+     "event": "close",
+     "day": 5,
+     "left": [],
+     "discarded": 0,
+     "revenue": 50
+    },
+    {
+     "event": "open",
+     "day": 6,
+     "morning_price": 5,
+     "fell_yesterday": true,
+     "loaves": 12
+    },
+    {
+     "event": "hour",
+     "day": 6,
+     "hour": 0,
+     "price": 5,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 0,
+       "color": "red",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      0
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 11,
+     "revenue_so_far": 5
+    },
+    {
+     "event": "hour",
+     "day": 6,
+     "hour": 1,
+     "price": 5,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [],
+     "bought": [],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 11,
+     "revenue_so_far": 5
+    },
+    {
+     "event": "hour",
+     "day": 6,
+     "hour": 2,
+     "price": 5,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 1,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 2,
+       "color": "blue",
+       "urgent": true
+      }
+     ],
+     "bought": [
+      1
+     ],
+     "waited": [],
+     "left": [
+      {
+       "id": 2,
+       "reason": "urgent"
+      }
+     ],
+     "waiting_now": [],
+     "loaves": 10,
+     "revenue_so_far": 10
+    },
+    {
+     "event": "hour",
+     "day": 6,
+     "hour": 3,
+     "price": 5,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [],
+     "bought": [],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 10,
+     "revenue_so_far": 10
+    },
+    {
+     "event": "hour",
+     "day": 6,
+     "hour": 4,
+     "price": 5,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 3,
+       "color": "blue",
+       "urgent": true
+      }
+     ],
+     "bought": [],
+     "waited": [],
+     "left": [
+      {
+       "id": 3,
+       "reason": "urgent"
+      }
+     ],
+     "waiting_now": [],
+     "loaves": 10,
+     "revenue_so_far": 10
+    },
+    {
+     "event": "hour",
+     "day": 6,
+     "hour": 5,
+     "price": 5,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 4,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 5,
+       "color": "blue",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      4
+     ],
+     "waited": [
+      5
+     ],
+     "left": [],
+     "waiting_now": [
+      5
+     ],
+     "loaves": 9,
+     "revenue_so_far": 15
+    },
+    {
+     "event": "hour",
+     "day": 6,
+     "hour": 6,
+     "price": 3,
+     "changed": true,
+     "old_price": 5,
+     "arrivals": [
+      {
+       "id": 6,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 7,
+       "color": "blue",
+       "urgent": false
+      },
+      {
+       "id": 8,
+       "color": "red",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 5,
+     "revenue_so_far": 27
+    },
+    {
+     "event": "hour",
+     "day": 6,
+     "hour": 7,
+     "price": 3,
+     "changed": false,
+     "old_price": null,
+     "arrivals": [
+      {
+       "id": 9,
+       "color": "red",
+       "urgent": true
+      },
+      {
+       "id": 10,
+       "color": "red",
+       "urgent": false
+      },
+      {
+       "id": 11,
+       "color": "blue",
+       "urgent": false
+      }
+     ],
+     "bought": [
+      9,
+      10,
+      11
+     ],
+     "waited": [],
+     "left": [],
+     "waiting_now": [],
+     "loaves": 2,
+     "revenue_so_far": 36
+    },
+    {
+     "event": "close",
+     "day": 6,
+     "left": [],
+     "discarded": 2,
+     "revenue": 36
+    }
+   ]
+  }
+ }
+}
