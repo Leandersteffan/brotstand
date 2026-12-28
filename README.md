@@ -4,13 +4,15 @@ A bakery stand with twelve loaves that spoil at closing. The seller sets a morni
 
 Version 1 of my first reinforcement learning project. The first agent lost clearly to a one-line rule. I found out why, fixed how it learns, and now it plays level with the best short rule: **44.47 before, 47.41 now**. The story is in [From the first agent to this one](#from-the-first-agent-to-this-one).
 
-The browser page replays recorded weeks. It does not invent sales.
+**[Watch it sell bread in your browser](https://leandersteffan.github.io/brotstand/)**. Nothing to install. The page replays recorded weeks. It does not invent sales.
 
-![The stand, the held-out scores, and the first day of the test week](docs/page.png)
+[![The stand, the held-out scores, and the first day of the test week](docs/page.png)](https://leandersteffan.github.io/brotstand/)
 
 ## Open the page
 
-From this folder:
+Online: https://leandersteffan.github.io/brotstand/
+
+Or on your own computer, from this folder:
 
 ```
 py -3 serve.py

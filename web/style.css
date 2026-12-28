@@ -284,6 +284,9 @@ button.rise[aria-pressed="true"] { background: var(--accent); color: #fff8ee; }
   .stat .v { font-size: 17px; }
 }
 
+.foot { margin-top: 22px; font-size: 14px; color: var(--ink-2); text-align: center; }
+.foot a { color: var(--wood-dark); }
+
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; }
 }
