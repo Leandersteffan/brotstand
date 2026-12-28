@@ -22,7 +22,7 @@
     },
     "train_mean_daily_revenue": 47.431285714285714,
     "heldout_mean_daily_revenue": {
-      "learned": 47.43385714285714,
+      "searched": 47.43385714285714,
       "always_3": 36.0,
       "always_4": 31.941714285714287,
       "4_then_3_at_hour_4": 37.89185714285714,
@@ -2865,8 +2865,8 @@
     "exported_week": {
       "seed": 9000000,
       "choice": "both",
-      "learned_drops_price": true,
-      "learned_price_drops": 7
+      "searched_drops_price": true,
+      "searched_price_drops": 7
     }
   },
   "week_seed": 9000000,
@@ -8481,7 +8481,7 @@
         }
       ]
     },
-    "learned": {
+    "searched": {
       "week_revenue": 342,
       "day_revenues": [
         36,

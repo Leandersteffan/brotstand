@@ -1,25 +1,18 @@
-"""Search one-change strategies on training weeks only, then score the winner once on held-out weeks.
+"""Search one-change strategies on training weeks only. publish.py scores the winner on held-out weeks.
 
 The game allows one opening price and at most one later change. This search tries
 those schedules, plus a few rules that drop only when bread is still left.
 Price 2 stays legal. The held-out weeks are not used to choose the winner.
 
-    PYTHONPATH=src .venv/Scripts/python -m brotstand.search --out artifacts
+    PYTHONPATH=src .venv/Scripts/python -m brotstand.search --out artifacts/search_check
 """
 import argparse
 import json
 import os
 import random
 
-from .agent import TablePolicy
-from .baselines import BASELINES, always_5
-from .evaluate import TRAIN_SEED_BASE, EVAL_SEED_BASE, eval_seeds, mean_daily_revenue, change_counts
-from .replay import build_replay, scripted_rise_day, write_json
+from .evaluate import TRAIN_SEED_BASE, EVAL_SEED_BASE, mean_daily_revenue
 from .rules import KEEP, PRICES, HOURS
-
-FIRST_POLICY = "artifacts/first_learner/policy.json"
-FIRST_REPORT = "artifacts/first_learner/report.json"
-PAGE_WEEK = 9_000_000
 
 SELECT_WEEKS = 1000
 
@@ -123,63 +116,13 @@ def save_policy(policy, path):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--select-weeks", type=int, default=SELECT_WEEKS)
-    ap.add_argument("--eval-weeks", type=int, default=1000)
     ap.add_argument("--seed", type=int, default=0)
-    ap.add_argument("--out", default="artifacts")
+    ap.add_argument("--out", default="artifacts/search_check")
     a = ap.parse_args()
     os.makedirs(a.out, exist_ok=True)
-    policy, train_score, curve, n = search(a.select_weeks, a.seed)
-    seeds = eval_seeds(a.eval_weeks)
-    learned = TablePolicy.load(FIRST_POLICY) if os.path.exists(FIRST_POLICY) else None
-    first_report = None
-    if os.path.exists(FIRST_REPORT):
-        with open(FIRST_REPORT) as f:
-            first_report = json.load(f)
-    heldout = {
-        "searched": mean_daily_revenue(policy, seeds),
-        **{name: mean_daily_revenue(p, seeds) for name, p in BASELINES.items()},
-        "always_5": mean_daily_revenue(always_5, seeds),
-    }
-    if learned is not None:
-        heldout["learned"] = mean_daily_revenue(learned, seeds)
-    report = {
-        "method": "schedule search on training weeks, shown beside the first Monte Carlo learner",
-        "select_weeks": a.select_weeks,
-        "candidates": n,
-        "train_seeds": [TRAIN_SEED_BASE, TRAIN_SEED_BASE + a.select_weeks - 1],
-        "eval_weeks": a.eval_weeks,
-        "eval_seeds": [seeds[0], seeds[-1]],
-        "selected_rule": policy.describe(),
-        "selected_spec": policy.spec(),
-        "train_mean_daily_revenue": train_score,
-        "heldout_mean_daily_revenue": heldout,
-        "heldout_change_counts": {
-            "searched": change_counts(policy, seeds),
-            **({"learned": change_counts(learned, seeds)} if learned is not None else {}),
-        },
-        "learning_curve_note": (
-            "Learning curve of the first Monte Carlo learner. The values include exploration moves. "
-            "Search is a separate comparison and appears in the bars, not in this curve."
-        ),
-        "curve_axis": "Training weeks",
-        "learning_curve": first_report["learning_curve"] if first_report else curve,
-        "search_curve": curve,
-    }
+    policy, score, _, n = search(a.select_weeks, a.seed)
     save_policy(policy, os.path.join(a.out, "policy.json"))
-    replay_learned = learned if learned is not None else policy
-    replay = build_replay(
-        replay_learned, report, eval_seeds(min(a.eval_weeks, 300)),
-        searched=policy if learned is not None else None,
-        week_seed=PAGE_WEEK if learned is not None else None,
-    )
-    write_json(replay, os.path.join(a.out, "replay.json"))
-    write_json(scripted_rise_day(), os.path.join(a.out, "rise_day.json"))
-    with open(os.path.join(a.out, "report.json"), "w") as f:
-        json.dump(report, f, indent=2)
-    print(policy.describe())
-    print("train", round(train_score, 3))
-    print(json.dumps(report["heldout_mean_daily_revenue"], indent=2))
-    print(json.dumps(report["heldout_change_counts"]))
+    print(policy.describe(), "| best of", n, "rules on training weeks:", round(score, 3))
 
 
 if __name__ == "__main__":

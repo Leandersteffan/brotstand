@@ -43,25 +43,27 @@ def pick_week(learned, seeds):
     return seeds[0], "none"
 
 
-def players(learned, untrained_seed, searched=None):
+def players(learned, untrained_seed, searched=None, first=None):
     out = {
         "untrained": RandomPolicy(untrained_seed),
         "always_3": BASELINES["always_3"],
         "drop_at_noon": BASELINES["4_then_3_at_hour_4"],
-        "learned": learned,
     }
+    if first is not None:
+        out["first_learner"] = first
+    out["learned"] = learned
     if searched is not None:
         out["searched"] = searched
     return out
 
 
-def build_replay(learned, report, eval_seeds, untrained_seed=0, searched=None, week_seed=None):
+def build_replay(learned, report, eval_seeds, untrained_seed=0, searched=None, week_seed=None, first=None):
     if week_seed is None:
         seed, why = pick_week(learned, eval_seeds[:300])
     else:
         seed, why = week_seed, "fixed"
     out = {"report": report, "week_seed": seed, "week_choice": why, "players": {}}
-    for name, pol in players(learned, untrained_seed, searched).items():
+    for name, pol in players(learned, untrained_seed, searched, first).items():
         w = play_week(pol, seed, record=True)
         drops, bought_after = drops_with_waiter_buying(w.trace)
         out["players"][name] = {

@@ -19,10 +19,10 @@
   const HAIR = ["#4a382b", "#2f2620", "#8a5a33", "#b98b52", "#6b6158"];
   const PLAYER_LABEL = {
     untrained: "Untrained", always_3: "Always 3", drop_at_noon: "Drop at noon",
-    learned: "Learned", searched: "Search",
+    first_learner: "First try", learned: "Learned", searched: "Search",
   };
   const HELDOUT_LABEL = {
-    searched: "Search", learned: "Learned", always_3: "Always 3", always_4: "Always 4",
+    searched: "Search", learned: "Learned", first_learner: "First try", always_3: "Always 3", always_4: "Always 4",
     "4_then_3_at_hour_4": "Drop at noon", always_5: "Always 5",
   };
   const TOTAL_LOAVES = 12;
@@ -56,7 +56,7 @@
     const ch = (s) => Math.round(lerp((pa >> s) & 255, (pb >> s) & 255, t));
     return "#" + ((1 << 24) | (ch(16) << 16) | (ch(8) << 8) | ch(0)).toString(16).slice(1);
   }
-  const who = (info) => `${COLOR_NAME[info.color]} (bis ${euro(LIMITS[info.color])})`;
+  const who = (info) => `${COLOR_NAME[info.color]} (up to ${euro(LIMITS[info.color])})`;
 
   // ------------------------------------------------------------------ simulated clock
   // All motion runs on one clock that only advances while playing, scaled by speed.
@@ -917,8 +917,10 @@
     }
     const W = 380, H = 240, m = { l: 38, r: 44, t: 26, b: 38 };
     const xs = pts.map((p) => p.weeks_end), ys = pts.map((p) => p.mean_daily_revenue);
+    const others = Array.isArray(report.other_curves) ? report.other_curves : [];
+    const allY = ys.concat(...others.map((c) => c.map((p) => p.mean_daily_revenue)));
     const xMax = Math.max(...xs);
-    const yLo = Math.floor(Math.min(...ys) / 5) * 5, yHi = Math.ceil(Math.max(...ys) / 5) * 5;
+    const yLo = Math.floor(Math.min(...allY) / 5) * 5, yHi = Math.ceil(Math.max(...allY) / 5) * 5;
     const X = (v) => m.l + (v / xMax) * (W - m.l - m.r);
     const Y = (v) => H - m.b - ((v - yLo) / (yHi - yLo || 1)) * (H - m.t - m.b);
     const s = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img",
@@ -933,7 +935,9 @@
       el("text", { x: X(t), y: H - m.b + 16, "text-anchor": "middle", "font-size": 11, fill: "#6e6253" }, s).textContent = t >= 1000 ? `${fmtInt(t / 1000)}k` : `${t}`;
     }
     el("text", { x: (m.l + W - m.r) / 2, y: H - 4, "text-anchor": "middle", "font-size": 11, fill: "#9a8d7b" }, s).textContent = (report && report.curve_axis) || "Training weeks";
-    const d = pts.map((p, i) => `${i ? "L" : "M"}${X(p.weeks_end).toFixed(1)} ${Y(p.mean_daily_revenue).toFixed(1)}`).join("");
+    const line = (c) => c.map((p, i) => `${i ? "L" : "M"}${X(p.weeks_end).toFixed(1)} ${Y(p.mean_daily_revenue).toFixed(1)}`).join("");
+    for (const c of others) el("path", { d: line(c), fill: "none", stroke: "#dcc3ab", "stroke-width": 1.3 }, s);
+    const d = line(pts);
     el("path", { d, fill: "none", stroke: "#b8562f", "stroke-width": 2, "stroke-linejoin": "round", "stroke-linecap": "round" }, s);
     const lastP = pts[pts.length - 1];
     el("circle", { cx: X(lastP.weeks_end), cy: Y(lastP.mean_daily_revenue), r: 4, fill: "#b8562f", stroke: "#fbf7ef", "stroke-width": 2 }, s);
@@ -974,8 +978,8 @@
     }
     const items = [
       ["learned", "Learned", "learned"],
+      ["first_learner", "First try", ""],
       ["searched", "Search", "searched"],
-      ["always_5", "Always 5", ""],
     ].filter(([k]) => h[k] != null);
     box.innerHTML = items.map(([k, label, cls]) =>
       `<div class="score ${cls}"><span>${label}</span><b>${fmt2(h[k])} €</b><small>per day on held-out weeks</small></div>`
@@ -1061,7 +1065,7 @@
         "Start <code>py -3 serve.py</code> in the project folder and open <code>http://127.0.0.1:8765/web/</code>.");
     } else {
       if (!replay) msgs.push("<b>The file <code>artifacts/replay.json</code> is missing.</b> Without it there is no week to play. " +
-        "Run the published search first (the command is in <code>TRAIN.txt</code>) and then reload the page.");
+        "Run the publish command first (the command is in <code>TRAIN.txt</code>) and then reload the page.");
       if (!rise) msgs.push("<b>The file <code>artifacts/rise_day.json</code> is missing.</b> The Price rise button is therefore disabled.");
     }
     message(msgs.map((m) => `<p style="margin:4px 0">${m}</p>`).join(""));

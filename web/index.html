@@ -18,9 +18,9 @@
   <div id="message" class="message" hidden></div>
 
   <p class="note" id="methodNote">
-    <b>Learned</b> is the Monte Carlo agent after 300,000 weeks. It opens at 5, still sometimes drops to 2, and averages 44.47 a day.
-    <b>Search</b> later compared 565 short rules on training weeks and kept the best: open at 5, drop to 3 in the last hour, 47.43 a day.
-    The same rule was already known as a hand comparison. Search selected it from the list.
+    <b>Learned</b> is the trained agent. It opens at 5 and usually drops to 3 in the last hour, 47.41 a day.
+    <b>First try</b> is the first agent. Its learning signal was mostly noise, and it stopped at 44.47.
+    <b>Search</b> is a yardstick, the best of 565 short rules: always open at 5 and drop to 3 in the last hour, 47.43. The agent was not given that rule.
   </p>
 
   <div class="scores" id="scores" hidden></div>
@@ -32,6 +32,7 @@
         <button type="button" data-player="untrained">Untrained</button>
         <button type="button" data-player="always_3">Always 3</button>
         <button type="button" data-player="drop_at_noon">Drop at noon</button>
+        <button type="button" data-player="first_learner">First try</button>
         <button type="button" data-player="learned">Learned</button>
         <button type="button" data-player="searched">Search</button>
       </div>
@@ -91,7 +92,7 @@
     </article>
 
     <article class="card">
-      <h2>Learning curve of the first learner</h2>
+      <h2>Learning curve</h2>
       <div class="chart" id="curve"></div>
       <p class="small" id="curveNote"></p>
     </article>

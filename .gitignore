@@ -5,3 +5,5 @@ __pycache__/
 artifacts/short_run/
 artifacts/montecarlo/
 artifacts/search_check/
+artifacts/learner_check/
+artifacts/publish_check/

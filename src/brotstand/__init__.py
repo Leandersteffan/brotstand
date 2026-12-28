@@ -1,1 +1,1 @@
-"""Brotstand: bread-stand pricing simulation with a small Monte Carlo agent."""
+"""Brotstand: bread-stand pricing simulation with a small tabular learner."""

@@ -1,4 +1,4 @@
-"""Train the Monte Carlo agent, evaluate on held-out weeks, write artifacts.
+"""The first Monte Carlo learner, kept to reproduce the history in the README. The current one is in learn.py.
 
     PYTHONPATH=src .venv/Scripts/python -m brotstand.train --weeks 30000 --penalty 2 --out artifacts/third_run
 
@@ -48,7 +48,7 @@ def main():
     ap.add_argument("--eval-weeks", type=int, default=1000)
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--penalty", type=float, default=0.0)
-    ap.add_argument("--out", default="artifacts")
+    ap.add_argument("--out", default="artifacts/montecarlo")
     a = ap.parse_args()
     os.makedirs(a.out, exist_ok=True)
     agent, curve = train(a.weeks, a.seed, penalty=a.penalty)

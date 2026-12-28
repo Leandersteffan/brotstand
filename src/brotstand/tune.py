@@ -1,4 +1,4 @@
-"""Choose the visit penalty on training seeds 1.000.000..1.000.999 only. Never touches held-out seeds.
+"""Part of the first learner's history. Choose the visit penalty on training seeds 1.000.000..1.000.999 only. Never touches held-out seeds.
 
     PYTHONPATH=src .venv/Scripts/python -m brotstand.tune --weeks 100000 --penalty 2
 """
