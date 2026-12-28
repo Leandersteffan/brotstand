@@ -25,5 +25,8 @@ Score the saved agents on the held-out weeks and rebuild the page files.
 Use --out artifacts to replace the published page:
   PYTHONPATH=src .venv/Scripts/python -m brotstand.publish --out artifacts/publish_check
 
+Compare the first agent and the current one on the same weeks:
+  PYTHONPATH=src .venv/Scripts/python -m brotstand.compare --out artifacts/comparison_check
+
 First Monte Carlo agent, kept so the README history can be reproduced:
   PYTHONPATH=src .venv/Scripts/python -m brotstand.train --weeks 300000 --eval-weeks 1000 --out artifacts/montecarlo

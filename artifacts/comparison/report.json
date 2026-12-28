@@ -1,0 +1,903 @@
+{
+ "train_weeks_per_run": 100000,
+ "rule_validation": 47.306714285714285,
+ "first_agent_runs": [
+  {
+   "run": 0,
+   "learning_curve": [
+    {
+     "weeks_end": 5000,
+     "mean_daily_revenue": 38.59428571428571
+    },
+    {
+     "weeks_end": 10000,
+     "mean_daily_revenue": 36.55357142857143
+    },
+    {
+     "weeks_end": 15000,
+     "mean_daily_revenue": 37.92357142857143
+    },
+    {
+     "weeks_end": 20000,
+     "mean_daily_revenue": 37.73714285714286
+    },
+    {
+     "weeks_end": 25000,
+     "mean_daily_revenue": 39.362857142857145
+    },
+    {
+     "weeks_end": 30000,
+     "mean_daily_revenue": 39.09285714285714
+    },
+    {
+     "weeks_end": 35000,
+     "mean_daily_revenue": 39.097857142857144
+    },
+    {
+     "weeks_end": 40000,
+     "mean_daily_revenue": 40.10214285714286
+    },
+    {
+     "weeks_end": 45000,
+     "mean_daily_revenue": 39.94714285714286
+    },
+    {
+     "weeks_end": 50000,
+     "mean_daily_revenue": 40.00928571428572
+    },
+    {
+     "weeks_end": 55000,
+     "mean_daily_revenue": 39.997142857142855
+    },
+    {
+     "weeks_end": 60000,
+     "mean_daily_revenue": 40.07928571428572
+    },
+    {
+     "weeks_end": 65000,
+     "mean_daily_revenue": 40.07
+    },
+    {
+     "weeks_end": 70000,
+     "mean_daily_revenue": 40.197857142857146
+    },
+    {
+     "weeks_end": 75000,
+     "mean_daily_revenue": 40.190714285714286
+    },
+    {
+     "weeks_end": 80000,
+     "mean_daily_revenue": 40.2
+    },
+    {
+     "weeks_end": 85000,
+     "mean_daily_revenue": 40.168571428571425
+    },
+    {
+     "weeks_end": 90000,
+     "mean_daily_revenue": 40.169285714285714
+    },
+    {
+     "weeks_end": 95000,
+     "mean_daily_revenue": 40.17642857142857
+    },
+    {
+     "weeks_end": 100000,
+     "mean_daily_revenue": 40.10857142857143
+    }
+   ],
+   "validation_mean_daily_revenue": 40.06514285714286
+  },
+  {
+   "run": 1,
+   "learning_curve": [
+    {
+     "weeks_end": 5000,
+     "mean_daily_revenue": 37.56071428571428
+    },
+    {
+     "weeks_end": 10000,
+     "mean_daily_revenue": 36.90071428571429
+    },
+    {
+     "weeks_end": 15000,
+     "mean_daily_revenue": 40.15071428571429
+    },
+    {
+     "weeks_end": 20000,
+     "mean_daily_revenue": 39.85857142857143
+    },
+    {
+     "weeks_end": 25000,
+     "mean_daily_revenue": 40.68071428571429
+    },
+    {
+     "weeks_end": 30000,
+     "mean_daily_revenue": 40.60857142857143
+    },
+    {
+     "weeks_end": 35000,
+     "mean_daily_revenue": 40.47071428571429
+    },
+    {
+     "weeks_end": 40000,
+     "mean_daily_revenue": 40.700714285714284
+    },
+    {
+     "weeks_end": 45000,
+     "mean_daily_revenue": 40.925
+    },
+    {
+     "weeks_end": 50000,
+     "mean_daily_revenue": 41.00857142857143
+    },
+    {
+     "weeks_end": 55000,
+     "mean_daily_revenue": 40.839285714285715
+    },
+    {
+     "weeks_end": 60000,
+     "mean_daily_revenue": 40.84928571428571
+    },
+    {
+     "weeks_end": 65000,
+     "mean_daily_revenue": 40.855714285714285
+    },
+    {
+     "weeks_end": 70000,
+     "mean_daily_revenue": 40.933571428571426
+    },
+    {
+     "weeks_end": 75000,
+     "mean_daily_revenue": 40.91285714285714
+    },
+    {
+     "weeks_end": 80000,
+     "mean_daily_revenue": 40.94
+    },
+    {
+     "weeks_end": 85000,
+     "mean_daily_revenue": 40.94357142857143
+    },
+    {
+     "weeks_end": 90000,
+     "mean_daily_revenue": 40.90785714285714
+    },
+    {
+     "weeks_end": 95000,
+     "mean_daily_revenue": 40.955714285714286
+    },
+    {
+     "weeks_end": 100000,
+     "mean_daily_revenue": 40.935
+    }
+   ],
+   "validation_mean_daily_revenue": 40.921285714285716
+  },
+  {
+   "run": 2,
+   "learning_curve": [
+    {
+     "weeks_end": 5000,
+     "mean_daily_revenue": 37.96071428571429
+    },
+    {
+     "weeks_end": 10000,
+     "mean_daily_revenue": 39.325
+    },
+    {
+     "weeks_end": 15000,
+     "mean_daily_revenue": 38.53642857142857
+    },
+    {
+     "weeks_end": 20000,
+     "mean_daily_revenue": 39.24785714285714
+    },
+    {
+     "weeks_end": 25000,
+     "mean_daily_revenue": 39.995
+    },
+    {
+     "weeks_end": 30000,
+     "mean_daily_revenue": 39.909285714285716
+    },
+    {
+     "weeks_end": 35000,
+     "mean_daily_revenue": 39.769285714285715
+    },
+    {
+     "weeks_end": 40000,
+     "mean_daily_revenue": 40.82857142857143
+    },
+    {
+     "weeks_end": 45000,
+     "mean_daily_revenue": 40.99214285714286
+    },
+    {
+     "weeks_end": 50000,
+     "mean_daily_revenue": 40.81285714285714
+    },
+    {
+     "weeks_end": 55000,
+     "mean_daily_revenue": 41.01357142857143
+    },
+    {
+     "weeks_end": 60000,
+     "mean_daily_revenue": 41.049285714285716
+    },
+    {
+     "weeks_end": 65000,
+     "mean_daily_revenue": 41.14642857142857
+    },
+    {
+     "weeks_end": 70000,
+     "mean_daily_revenue": 41.09428571428571
+    },
+    {
+     "weeks_end": 75000,
+     "mean_daily_revenue": 41.11714285714286
+    },
+    {
+     "weeks_end": 80000,
+     "mean_daily_revenue": 41.14142857142857
+    },
+    {
+     "weeks_end": 85000,
+     "mean_daily_revenue": 41.135714285714286
+    },
+    {
+     "weeks_end": 90000,
+     "mean_daily_revenue": 41.21
+    },
+    {
+     "weeks_end": 95000,
+     "mean_daily_revenue": 41.135714285714286
+    },
+    {
+     "weeks_end": 100000,
+     "mean_daily_revenue": 41.13142857142857
+    }
+   ],
+   "validation_mean_daily_revenue": 41.07371428571429
+  },
+  {
+   "run": 3,
+   "learning_curve": [
+    {
+     "weeks_end": 5000,
+     "mean_daily_revenue": 33.331428571428575
+    },
+    {
+     "weeks_end": 10000,
+     "mean_daily_revenue": 36.94
+    },
+    {
+     "weeks_end": 15000,
+     "mean_daily_revenue": 36.777857142857144
+    },
+    {
+     "weeks_end": 20000,
+     "mean_daily_revenue": 37.379285714285714
+    },
+    {
+     "weeks_end": 25000,
+     "mean_daily_revenue": 38.61642857142857
+    },
+    {
+     "weeks_end": 30000,
+     "mean_daily_revenue": 38.975
+    },
+    {
+     "weeks_end": 35000,
+     "mean_daily_revenue": 38.97
+    },
+    {
+     "weeks_end": 40000,
+     "mean_daily_revenue": 39.527857142857144
+    },
+    {
+     "weeks_end": 45000,
+     "mean_daily_revenue": 39.22428571428571
+    },
+    {
+     "weeks_end": 50000,
+     "mean_daily_revenue": 39.19642857142857
+    },
+    {
+     "weeks_end": 55000,
+     "mean_daily_revenue": 39.22071428571429
+    },
+    {
+     "weeks_end": 60000,
+     "mean_daily_revenue": 39.229285714285716
+    },
+    {
+     "weeks_end": 65000,
+     "mean_daily_revenue": 39.21142857142857
+    },
+    {
+     "weeks_end": 70000,
+     "mean_daily_revenue": 39.15
+    },
+    {
+     "weeks_end": 75000,
+     "mean_daily_revenue": 39.144285714285715
+    },
+    {
+     "weeks_end": 80000,
+     "mean_daily_revenue": 39.128571428571426
+    },
+    {
+     "weeks_end": 85000,
+     "mean_daily_revenue": 39.18071428571429
+    },
+    {
+     "weeks_end": 90000,
+     "mean_daily_revenue": 39.24857142857143
+    },
+    {
+     "weeks_end": 95000,
+     "mean_daily_revenue": 39.29071428571429
+    },
+    {
+     "weeks_end": 100000,
+     "mean_daily_revenue": 39.26714285714286
+    }
+   ],
+   "validation_mean_daily_revenue": 39.276428571428575
+  },
+  {
+   "run": 4,
+   "learning_curve": [
+    {
+     "weeks_end": 5000,
+     "mean_daily_revenue": 36.816428571428574
+    },
+    {
+     "weeks_end": 10000,
+     "mean_daily_revenue": 37.59571428571429
+    },
+    {
+     "weeks_end": 15000,
+     "mean_daily_revenue": 36.85642857142857
+    },
+    {
+     "weeks_end": 20000,
+     "mean_daily_revenue": 37.598571428571425
+    },
+    {
+     "weeks_end": 25000,
+     "mean_daily_revenue": 38.27428571428572
+    },
+    {
+     "weeks_end": 30000,
+     "mean_daily_revenue": 39.317142857142855
+    },
+    {
+     "weeks_end": 35000,
+     "mean_daily_revenue": 39.642857142857146
+    },
+    {
+     "weeks_end": 40000,
+     "mean_daily_revenue": 40.542857142857144
+    },
+    {
+     "weeks_end": 45000,
+     "mean_daily_revenue": 40.88285714285714
+    },
+    {
+     "weeks_end": 50000,
+     "mean_daily_revenue": 40.90071428571429
+    },
+    {
+     "weeks_end": 55000,
+     "mean_daily_revenue": 41.33428571428571
+    },
+    {
+     "weeks_end": 60000,
+     "mean_daily_revenue": 41.169285714285714
+    },
+    {
+     "weeks_end": 65000,
+     "mean_daily_revenue": 41.74071428571428
+    },
+    {
+     "weeks_end": 70000,
+     "mean_daily_revenue": 41.70428571428572
+    },
+    {
+     "weeks_end": 75000,
+     "mean_daily_revenue": 41.744285714285716
+    },
+    {
+     "weeks_end": 80000,
+     "mean_daily_revenue": 41.90857142857143
+    },
+    {
+     "weeks_end": 85000,
+     "mean_daily_revenue": 41.90857142857143
+    },
+    {
+     "weeks_end": 90000,
+     "mean_daily_revenue": 41.91428571428571
+    },
+    {
+     "weeks_end": 95000,
+     "mean_daily_revenue": 41.91428571428571
+    },
+    {
+     "weeks_end": 100000,
+     "mean_daily_revenue": 42.160714285714285
+    }
+   ],
+   "validation_mean_daily_revenue": 42.14142857142857
+  }
+ ],
+ "current_runs": [
+  {
+   "run": 0,
+   "learning_curve": [
+    {
+     "weeks_end": 5000,
+     "mean_daily_revenue": 44.23571428571429
+    },
+    {
+     "weeks_end": 10000,
+     "mean_daily_revenue": 45.557857142857145
+    },
+    {
+     "weeks_end": 15000,
+     "mean_daily_revenue": 46.395714285714284
+    },
+    {
+     "weeks_end": 20000,
+     "mean_daily_revenue": 46.722857142857144
+    },
+    {
+     "weeks_end": 25000,
+     "mean_daily_revenue": 46.76357142857143
+    },
+    {
+     "weeks_end": 30000,
+     "mean_daily_revenue": 46.879285714285714
+    },
+    {
+     "weeks_end": 35000,
+     "mean_daily_revenue": 46.93928571428572
+    },
+    {
+     "weeks_end": 40000,
+     "mean_daily_revenue": 47.02142857142857
+    },
+    {
+     "weeks_end": 45000,
+     "mean_daily_revenue": 47.012142857142855
+    },
+    {
+     "weeks_end": 50000,
+     "mean_daily_revenue": 47.042142857142856
+    },
+    {
+     "weeks_end": 55000,
+     "mean_daily_revenue": 47.10785714285714
+    },
+    {
+     "weeks_end": 60000,
+     "mean_daily_revenue": 47.12571428571429
+    },
+    {
+     "weeks_end": 65000,
+     "mean_daily_revenue": 47.155
+    },
+    {
+     "weeks_end": 70000,
+     "mean_daily_revenue": 47.135714285714286
+    },
+    {
+     "weeks_end": 75000,
+     "mean_daily_revenue": 47.20142857142857
+    },
+    {
+     "weeks_end": 80000,
+     "mean_daily_revenue": 47.222142857142856
+    },
+    {
+     "weeks_end": 85000,
+     "mean_daily_revenue": 47.19357142857143
+    },
+    {
+     "weeks_end": 90000,
+     "mean_daily_revenue": 47.21142857142857
+    },
+    {
+     "weeks_end": 95000,
+     "mean_daily_revenue": 47.206428571428575
+    },
+    {
+     "weeks_end": 100000,
+     "mean_daily_revenue": 47.225
+    }
+   ],
+   "validation_mean_daily_revenue": 47.187285714285714
+  },
+  {
+   "run": 1,
+   "learning_curve": [
+    {
+     "weeks_end": 5000,
+     "mean_daily_revenue": 44.34
+    },
+    {
+     "weeks_end": 10000,
+     "mean_daily_revenue": 45.61785714285714
+    },
+    {
+     "weeks_end": 15000,
+     "mean_daily_revenue": 46.294285714285714
+    },
+    {
+     "weeks_end": 20000,
+     "mean_daily_revenue": 46.57714285714286
+    },
+    {
+     "weeks_end": 25000,
+     "mean_daily_revenue": 46.723571428571425
+    },
+    {
+     "weeks_end": 30000,
+     "mean_daily_revenue": 46.82642857142857
+    },
+    {
+     "weeks_end": 35000,
+     "mean_daily_revenue": 46.955
+    },
+    {
+     "weeks_end": 40000,
+     "mean_daily_revenue": 47.00785714285714
+    },
+    {
+     "weeks_end": 45000,
+     "mean_daily_revenue": 47.14214285714286
+    },
+    {
+     "weeks_end": 50000,
+     "mean_daily_revenue": 47.19642857142857
+    },
+    {
+     "weeks_end": 55000,
+     "mean_daily_revenue": 47.182857142857145
+    },
+    {
+     "weeks_end": 60000,
+     "mean_daily_revenue": 47.20285714285714
+    },
+    {
+     "weeks_end": 65000,
+     "mean_daily_revenue": 47.20928571428571
+    },
+    {
+     "weeks_end": 70000,
+     "mean_daily_revenue": 47.192142857142855
+    },
+    {
+     "weeks_end": 75000,
+     "mean_daily_revenue": 47.20357142857143
+    },
+    {
+     "weeks_end": 80000,
+     "mean_daily_revenue": 47.232142857142854
+    },
+    {
+     "weeks_end": 85000,
+     "mean_daily_revenue": 47.215714285714284
+    },
+    {
+     "weeks_end": 90000,
+     "mean_daily_revenue": 47.21357142857143
+    },
+    {
+     "weeks_end": 95000,
+     "mean_daily_revenue": 47.19428571428571
+    },
+    {
+     "weeks_end": 100000,
+     "mean_daily_revenue": 47.245
+    }
+   ],
+   "validation_mean_daily_revenue": 47.21771428571429
+  },
+  {
+   "run": 2,
+   "learning_curve": [
+    {
+     "weeks_end": 5000,
+     "mean_daily_revenue": 44.10928571428571
+    },
+    {
+     "weeks_end": 10000,
+     "mean_daily_revenue": 45.79
+    },
+    {
+     "weeks_end": 15000,
+     "mean_daily_revenue": 46.277857142857144
+    },
+    {
+     "weeks_end": 20000,
+     "mean_daily_revenue": 46.67142857142857
+    },
+    {
+     "weeks_end": 25000,
+     "mean_daily_revenue": 46.85928571428571
+    },
+    {
+     "weeks_end": 30000,
+     "mean_daily_revenue": 46.85928571428571
+    },
+    {
+     "weeks_end": 35000,
+     "mean_daily_revenue": 46.89142857142857
+    },
+    {
+     "weeks_end": 40000,
+     "mean_daily_revenue": 46.945
+    },
+    {
+     "weeks_end": 45000,
+     "mean_daily_revenue": 47.059285714285714
+    },
+    {
+     "weeks_end": 50000,
+     "mean_daily_revenue": 47.15
+    },
+    {
+     "weeks_end": 55000,
+     "mean_daily_revenue": 47.183571428571426
+    },
+    {
+     "weeks_end": 60000,
+     "mean_daily_revenue": 47.18857142857143
+    },
+    {
+     "weeks_end": 65000,
+     "mean_daily_revenue": 47.18857142857143
+    },
+    {
+     "weeks_end": 70000,
+     "mean_daily_revenue": 47.19642857142857
+    },
+    {
+     "weeks_end": 75000,
+     "mean_daily_revenue": 47.17357142857143
+    },
+    {
+     "weeks_end": 80000,
+     "mean_daily_revenue": 47.23357142857143
+    },
+    {
+     "weeks_end": 85000,
+     "mean_daily_revenue": 47.23357142857143
+    },
+    {
+     "weeks_end": 90000,
+     "mean_daily_revenue": 47.22
+    },
+    {
+     "weeks_end": 95000,
+     "mean_daily_revenue": 47.190714285714286
+    },
+    {
+     "weeks_end": 100000,
+     "mean_daily_revenue": 47.207857142857144
+    }
+   ],
+   "validation_mean_daily_revenue": 47.17514285714286
+  },
+  {
+   "run": 3,
+   "learning_curve": [
+    {
+     "weeks_end": 5000,
+     "mean_daily_revenue": 41.80357142857143
+    },
+    {
+     "weeks_end": 10000,
+     "mean_daily_revenue": 45.27928571428571
+    },
+    {
+     "weeks_end": 15000,
+     "mean_daily_revenue": 45.91642857142857
+    },
+    {
+     "weeks_end": 20000,
+     "mean_daily_revenue": 46.559285714285714
+    },
+    {
+     "weeks_end": 25000,
+     "mean_daily_revenue": 46.76285714285714
+    },
+    {
+     "weeks_end": 30000,
+     "mean_daily_revenue": 46.81071428571428
+    },
+    {
+     "weeks_end": 35000,
+     "mean_daily_revenue": 46.94571428571429
+    },
+    {
+     "weeks_end": 40000,
+     "mean_daily_revenue": 46.995
+    },
+    {
+     "weeks_end": 45000,
+     "mean_daily_revenue": 47.10285714285714
+    },
+    {
+     "weeks_end": 50000,
+     "mean_daily_revenue": 47.14928571428572
+    },
+    {
+     "weeks_end": 55000,
+     "mean_daily_revenue": 47.21142857142857
+    },
+    {
+     "weeks_end": 60000,
+     "mean_daily_revenue": 47.22
+    },
+    {
+     "weeks_end": 65000,
+     "mean_daily_revenue": 47.199285714285715
+    },
+    {
+     "weeks_end": 70000,
+     "mean_daily_revenue": 47.182857142857145
+    },
+    {
+     "weeks_end": 75000,
+     "mean_daily_revenue": 47.197857142857146
+    },
+    {
+     "weeks_end": 80000,
+     "mean_daily_revenue": 47.27214285714286
+    },
+    {
+     "weeks_end": 85000,
+     "mean_daily_revenue": 47.308571428571426
+    },
+    {
+     "weeks_end": 90000,
+     "mean_daily_revenue": 47.28928571428571
+    },
+    {
+     "weeks_end": 95000,
+     "mean_daily_revenue": 47.293571428571425
+    },
+    {
+     "weeks_end": 100000,
+     "mean_daily_revenue": 47.317142857142855
+    }
+   ],
+   "validation_mean_daily_revenue": 47.222142857142856
+  },
+  {
+   "run": 4,
+   "learning_curve": [
+    {
+     "weeks_end": 5000,
+     "mean_daily_revenue": 44.18571428571428
+    },
+    {
+     "weeks_end": 10000,
+     "mean_daily_revenue": 45.71
+    },
+    {
+     "weeks_end": 15000,
+     "mean_daily_revenue": 46.31142857142857
+    },
+    {
+     "weeks_end": 20000,
+     "mean_daily_revenue": 46.761428571428574
+    },
+    {
+     "weeks_end": 25000,
+     "mean_daily_revenue": 46.90571428571429
+    },
+    {
+     "weeks_end": 30000,
+     "mean_daily_revenue": 46.97857142857143
+    },
+    {
+     "weeks_end": 35000,
+     "mean_daily_revenue": 47.0
+    },
+    {
+     "weeks_end": 40000,
+     "mean_daily_revenue": 47.06142857142857
+    },
+    {
+     "weeks_end": 45000,
+     "mean_daily_revenue": 47.136428571428574
+    },
+    {
+     "weeks_end": 50000,
+     "mean_daily_revenue": 47.144285714285715
+    },
+    {
+     "weeks_end": 55000,
+     "mean_daily_revenue": 47.17928571428571
+    },
+    {
+     "weeks_end": 60000,
+     "mean_daily_revenue": 47.17785714285714
+    },
+    {
+     "weeks_end": 65000,
+     "mean_daily_revenue": 47.19428571428571
+    },
+    {
+     "weeks_end": 70000,
+     "mean_daily_revenue": 47.212857142857146
+    },
+    {
+     "weeks_end": 75000,
+     "mean_daily_revenue": 47.223571428571425
+    },
+    {
+     "weeks_end": 80000,
+     "mean_daily_revenue": 47.21857142857143
+    },
+    {
+     "weeks_end": 85000,
+     "mean_daily_revenue": 47.22857142857143
+    },
+    {
+     "weeks_end": 90000,
+     "mean_daily_revenue": 47.25928571428572
+    },
+    {
+     "weeks_end": 95000,
+     "mean_daily_revenue": 47.25214285714286
+    },
+    {
+     "weeks_end": 100000,
+     "mean_daily_revenue": 47.27214285714286
+    }
+   ],
+   "validation_mean_daily_revenue": 47.233714285714285
+  }
+ ],
+ "heldout_days": {
+  "first_learner": {
+   "days": 7000,
+   "open_at_5": 7000,
+   "to_3_in_last_hour": 2640,
+   "to_3_earlier": 1860,
+   "to_2": 901,
+   "raise": 208,
+   "other_change": 429,
+   "no_change": 962,
+   "loaves_thrown_away": 7980
+  },
+  "learned": {
+   "days": 7000,
+   "open_at_5": 7000,
+   "to_3_in_last_hour": 6270,
+   "to_3_earlier": 508,
+   "to_2": 58,
+   "raise": 0,
+   "other_change": 112,
+   "no_change": 52,
+   "loaves_thrown_away": 3914
+  },
+  "searched": {
+   "days": 7000,
+   "open_at_5": 7000,
+   "to_3_in_last_hour": 7000,
+   "to_3_earlier": 0,
+   "to_2": 0,
+   "raise": 0,
+   "other_change": 0,
+   "no_change": 0,
+   "loaves_thrown_away": 4047
+  }
+ }
+}

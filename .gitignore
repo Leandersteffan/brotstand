@@ -7,3 +7,4 @@ artifacts/montecarlo/
 artifacts/search_check/
 artifacts/learner_check/
 artifacts/publish_check/
+artifacts/comparison_check/
